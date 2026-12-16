@@ -1,0 +1,88 @@
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub[39m
+
+ [32m✓[39m [30m[43m app [49m[39m tests/chat-mentions.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 24[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/attached-files.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 238[2mms[22m[39m
+ [31m❯[39m [30m[43m app [49m[39m tests/chat-drafts.test.ts [2m([22m[2m8 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[32m 174[2mms[22m[39m
+   [32m✓[39m where a draft is kept [2m(3)[22m
+     [32m✓[39m one key per member, channel and thread, behind the home it was typed in[32m 8[2mms[22m[39m
+     [32m✓[39m an empty box keeps nothing, and a draft older than 30 days or unreadable is dropped[32m 2[2mms[22m[39m
+     [32m✓[39m a channel's drafts are its own box and its threads, never a channel whose id starts the same[32m 2[2mms[22m[39m
+   [32m✓[39m the chat box keeps its draft [2m(4)[22m
+     [32m✓[39m a reload brings back what was typed, in that box only[32m 65[2mms[22m[39m
+     [32m✓[39m sending clears it[32m 19[2mms[22m[39m
+     [32m✓[39m a send that fails keeps it, to come back after a reload[32m 17[2mms[22m[39m
+     [32m✓[39m a failed send set aside while a new draft is typed comes back too[32m 29[2mms[22m[39m
+   [31m❯[39m asking a question that mentions no one [2m(1)[22m
+[31m     [31m×[31m the box says so before it is sent, and stops once someone is mentioned[39m[32m 30[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/chat-wide-blocks.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 75[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/chat-feed.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/chat-sending.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/composer-mention-a11y.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 69[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m [30m[43m app [49m[39m tests/chat-drafts.test.ts[2m > [22masking a question that mentions no one[2m > [22mthe box says so before it is sent, and stops once someone is mentioned
+[31m[1mAssertionError[22m: expected <p data-unasked="true" …(2)>…(2)</p> to be null[39m
+
+[32m- Expected:[39m
+null
+
+[31m+ Received:[39m
+<p
+  class="flex w-full items-center gap-1.5 px-3 pt-2 text-xs text-muted-foreground"
+  data-unasked="true"
+  role="status"
+>
+  <svg
+    aria-hidden="true"
+    class="lucide lucide-circle-question-mark lucide-help-circle lucide-circle-help size-3.5 shrink-0 text-warning-fg"
+    fill="none"
+    height="24"
+    stroke="currentColor"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-width="2"
+    viewBox="0 0 24 24"
+    width="24"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <circle
+      cx="12"
+      cy="12"
+      r="10"
+    />
+    <path
+      d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"
+    />
+    <path
+      d="M12 17h.01"
+    />
+  </svg>
+  <span>
+    No one mentioned
+    . Mention someone with @ so the question reaches them.
+  </span>
+</p>
+
+[36m [2m❯[22m tests/chat-drafts.test.ts:[2m172:50[22m[39m
+    [90m170|[39m     await act(async () => void area().dispatchEvent(new KeyboardEvent(…
+    [90m171|[39m     [34mexpect[39m([34marea[39m()[33m.[39mvalue)[33m.[39m[34mtoContain[39m([32m'@Asha'[39m)[33m;[39m
+    [90m172|[39m     [34mexpect[39m(host[33m.[39m[34mquerySelector[39m([32m'[data-unasked]'[39m))[33m.[39m[34mtoBeNull[39m()[33m;[39m
+    [90m   |[39m                                                  [31m^[39m
+    [90m173|[39m   })[33m;[39m
+    [90m174|[39m })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m6 passed[39m[22m[90m (7)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m62 passed[39m[22m[90m (63)[39m
+[2m   Start at [22m 07:43:25
+[2m   Duration [22m 3.18s[2m (import 67%, environment 14%, transform 9%, tests 9%)[22m
+
+[2m    Isolate [22m [33m7 workers spawned[39m[2m · ~231ms startup each (spawn + environment, per file)[22m
+[2m            [22m [2mat least ~308ms faster with [22m[33misolate: false[39m[2m — reuses workers across files instead of one per file[22m
+
+
+::error file=/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/tests/chat-drafts.test.ts,title=[app] tests/chat-drafts.test.ts > asking a question that mentions no one > the box says so before it is sent%2C and stops once someone is mentioned,line=172,column=50::AssertionError: expected <p data-unasked="true" …(2)>…(2)</p> to be null%0A%0A- Expected:%0Anull%0A%0A+ Received:%0A<p%0A  class="flex w-full items-center gap-1.5 px-3 pt-2 text-xs text-muted-foreground"%0A  data-unasked="true"%0A  role="status"%0A>%0A  <svg%0A    aria-hidden="true"%0A    class="lucide lucide-circle-question-mark lucide-help-circle lucide-circle-help size-3.5 shrink-0 text-warning-fg"%0A    fill="none"%0A    height="24"%0A    stroke="currentColor"%0A    stroke-linecap="round"%0A    stroke-linejoin="round"%0A    stroke-width="2"%0A    viewBox="0 0 24 24"%0A    width="24"%0A    xmlns="http://www.w3.org/2000/svg"%0A  >%0A    <circle%0A      cx="12"%0A      cy="12"%0A      r="10"%0A    />%0A    <path%0A      d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"%0A    />%0A    <path%0A      d="M12 17h.01"%0A    />%0A  </svg>%0A  <span>%0A    No one mentioned%0A    . Mention someone with @ so the question reaches them.%0A  </span>%0A</p>%0A%0A ❯ tests/chat-drafts.test.ts:172:50%0A%0A

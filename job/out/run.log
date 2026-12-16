@@ -1,0 +1,215 @@
+npm warn deprecated eslint@9.39.5: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 684 packages in 9s
+Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
+Hit:2 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble InRelease
+Get:3 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+Get:6 https://apt.postgresql.org/pub/repos/apt noble-pgdg InRelease [189 kB]
+Get:4 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+Get:5 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+Get:8 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1549 kB]
+Get:9 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [329 kB]
+Get:10 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1757 kB]
+Get:11 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [363 kB]
+Get:12 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2082 kB]
+Get:25 https://apt.postgresql.org/pub/repos/apt noble-pgdg/main amd64 Packages [1312 kB]
+Get:13 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [471 kB]
+Get:14 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [50.7 kB]
+Get:15 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [14.9 kB]
+Get:26 https://packages.microsoft.com/ubuntu/24.04/prod noble/main armhf Packages [12.7 kB]
+Get:16 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [31.2 kB]
+Get:17 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1312 kB]
+Get:27 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [965 kB]
+Get:18 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-security/main Translation-en [260 kB]
+Get:19 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1290 kB]
+Get:20 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [274 kB]
+Get:21 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1979 kB]
+Get:22 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [451 kB]
+Get:28 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [888 kB]
+Get:23 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [54.3 kB]
+Get:24 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-security/multiverse Translation-en [13.5 kB]
+Fetched 16.0 MB in 1s (10.8 MB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  postgresql-client-17
+Suggested packages:
+  postgresql-doc-17
+The following NEW packages will be installed:
+  postgresql-17 postgresql-client-17
+0 upgraded, 2 newly installed, 0 to remove and 189 not upgraded.
+Need to get 19.1 MB of archives.
+After this operation, 70.8 MB of additional disk space will be used.
+Get:1 https://apt.postgresql.org/pub/repos/apt noble-pgdg/main amd64 postgresql-client-17 amd64 17.12-1.pgdg24.04+1 [2051 kB]
+Get:2 https://apt.postgresql.org/pub/repos/apt noble-pgdg/main amd64 postgresql-17 amd64 17.12-1.pgdg24.04+1 [17.1 MB]
+Preconfiguring packages ...
+Fetched 19.1 MB in 0s (108 MB/s)
+Selecting previously unselected package postgresql-client-17.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 216822 files and directories currently installed.)
+Preparing to unpack .../postgresql-client-17_17.12-1.pgdg24.04+1_amd64.deb ...
+Unpacking postgresql-client-17 (17.12-1.pgdg24.04+1) ...
+Selecting previously unselected package postgresql-17.
+Preparing to unpack .../postgresql-17_17.12-1.pgdg24.04+1_amd64.deb ...
+Unpacking postgresql-17 (17.12-1.pgdg24.04+1) ...
+Setting up postgresql-client-17 (17.12-1.pgdg24.04+1) ...
+update-alternatives: using /usr/share/postgresql/17/man/man1/psql.1.gz to provide /usr/share/man/man1/psql.1.gz (psql.1.gz) in auto mode
+Setting up postgresql-17 (17.12-1.pgdg24.04+1) ...
+Processing triggers for postgresql-common (297.pgdg24.04+1) ...
+Building PostgreSQL dictionaries from installed myspell/hunspell packages...
+  en_us
+Removing obsolete dictionary files:
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+The files belonging to this database system will be owned by user "runner".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "C.UTF-8".
+The default database encoding has accordingly been set to "UTF8".
+The default text search configuration will be set to "english".
+
+Data page checksums are disabled.
+
+creating directory /home/runner/work/_temp/atlas-postgres/data ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... posix
+selecting default "max_connections" ... 100
+selecting default "shared_buffers" ... 128MB
+selecting default time zone ... Etc/UTC
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+
+Sync to disk skipped.
+The data directory might become corrupt if the operating system crashes.
+
+Success. You can now start the database server using:
+
+    /usr/lib/postgresql/17/bin/pg_ctl -D /home/runner/work/_temp/atlas-postgres/data -l logfile start
+
+waiting for server to start.... done
+server started
+127.0.0.1:54329 - accepting connections
+app tests: 1
+legacy tests: 1
+lint: 1
+build: 1
+  >
+    <circle
+      cx="12"
+      cy="12"
+      r="10"
+    />
+    <path
+      d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"
+    />
+    <path
+      d="M12 17h.01"
+    />
+  </svg>
+  <span>
+    No one mentioned
+    . Mention someone with @ so the question reaches them.
+  </span>
+</p>
+
+[36m [2m❯[22m tests/chat-drafts.test.ts:[2m172:50[22m[39m
+    [90m170|[39m     await act(async () => void area().dispatchEvent(new KeyboardEvent(…
+    [90m171|[39m     [34mexpect[39m([34marea[39m()[33m.[39mvalue)[33m.[39m[34mtoContain[39m([32m'@Asha'[39m)[33m;[39m
+    [90m172|[39m     [34mexpect[39m(host[33m.[39m[34mquerySelector[39m([32m'[data-unasked]'[39m))[33m.[39m[34mtoBeNull[39m()[33m;[39m
+    [90m   |[39m                                                  [31m^[39m
+    [90m173|[39m   })[33m;[39m
+    [90m174|[39m })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m6 passed[39m[22m[90m (7)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m62 passed[39m[22m[90m (63)[39m
+[2m   Start at [22m 07:43:25
+[2m   Duration [22m 3.18s[2m (import 67%, environment 14%, transform 9%, tests 9%)[22m
+
+[2m    Isolate [22m [33m7 workers spawned[39m[2m · ~231ms startup each (spawn + environment, per file)[22m
+[2m            [22m [2mat least ~308ms faster with [22m[33misolate: false[39m[2m — reuses workers across files instead of one per file[22m
+
+
+::error file=/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/tests/chat-drafts.test.ts,title=[app] tests/chat-drafts.test.ts > asking a question that mentions no one > the box says so before it is sent%2C and stops once someone is mentioned,line=172,column=50::AssertionError: expected <p data-unasked="true" …(2)>…(2)</p> to be null%0A%0A- Expected:%0Anull%0A%0A+ Received:%0A<p%0A  class="flex w-full items-center gap-1.5 px-3 pt-2 text-xs text-muted-foreground"%0A  data-unasked="true"%0A  role="status"%0A>%0A  <svg%0A    aria-hidden="true"%0A    class="lucide lucide-circle-question-mark lucide-help-circle lucide-circle-help size-3.5 shrink-0 text-warning-fg"%0A    fill="none"%0A    height="24"%0A    stroke="currentColor"%0A    stroke-linecap="round"%0A    stroke-linejoin="round"%0A    stroke-width="2"%0A    viewBox="0 0 24 24"%0A    width="24"%0A    xmlns="http://www.w3.org/2000/svg"%0A  >%0A    <circle%0A      cx="12"%0A      cy="12"%0A      r="10"%0A    />%0A    <path%0A      d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"%0A    />%0A    <path%0A      d="M12 17h.01"%0A    />%0A  </svg>%0A  <span>%0A    No one mentioned%0A    . Mention someone with @ so the question reaches them.%0A  </span>%0A</p>%0A%0A ❯ tests/chat-drafts.test.ts:172:50%0A%0A
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ [32m✓[39m [30m[43m legacy [49m[39m tests/chat-page.test.ts [2m([22m[2m1 test[22m[2m)[22m[33m 681[2mms[22m[39m
+   [33m[2m✓[22m[39m a channel says its name once, and a project chat is "Project / Chat"[33m 680[2mms[22m[39m
+ [32m✓[39m [30m[43m legacy [49m[39m tests/chat-channel-gone.test.ts [2m([22m[2m1 test[22m[2m)[22m[33m 891[2mms[22m[39m
+   [33m[2m✓[22m[39m a link to a missing channel is Not found with no composer, and a deleted channel keeps what was typed in it[33m 890[2mms[22m[39m
+ [32m✓[39m [30m[43m legacy [49m[39m tests/chat-edited-marker.test.ts [2m([22m[2m1 test[22m[2m)[22m[33m 725[2mms[22m[39m
+   [33m[2m✓[22m[39m editing a chat message twice renders the final body and exactly one edited marker[33m 724[2mms[22m[39m
+ [31m❯[39m [30m[43m legacy [49m[39m tests/chat-sent-row.test.ts [2m([22m[2m5 tests[22m[2m | [22m[31m5 failed[39m[2m)[22m[33m 7108[2mms[22m[39m
+[31m   [31m×[31m the delete question opened as a message is sent survives its server copy, and deletes it[39m[33m 1775[2mms[22m[39m
+[31m   [31m×[31m the "⋯" menu opened as a message is sent stays open when its server copy arrives[39m[33m 1392[2mms[22m[39m
+[31m   [31m×[31m an edit opened as a message is sent keeps its typing when the server copy arrives, and saves[39m[33m 1327[2mms[22m[39m
+[31m   [31m×[31m a question that mentions no one says so from the moment it is sent, not only once the server answers[39m[33m 1292[2mms[22m[39m
+[31m   [31m×[31m a message that is only a file has no empty text line above the file (F46)[39m[33m 1319[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 5 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m [30m[43m legacy [49m[39m tests/chat-sent-row.test.ts[2m > [22mthe delete question opened as a message is sent survives its server copy, and deletes it
+[41m[1m FAIL [22m[49m [30m[43m legacy [49m[39m tests/chat-sent-row.test.ts[2m > [22mthe "⋯" menu opened as a message is sent stays open when its server copy arrives
+[41m[1m FAIL [22m[49m [30m[43m legacy [49m[39m tests/chat-sent-row.test.ts[2m > [22man edit opened as a message is sent keeps its typing when the server copy arrives, and saves
+[41m[1m FAIL [22m[49m [30m[43m legacy [49m[39m tests/chat-sent-row.test.ts[2m > [22ma question that mentions no one says so from the moment it is sent, not only once the server answers
+[41m[1m FAIL [22m[49m [30m[43m legacy [49m[39m tests/chat-sent-row.test.ts[2m > [22ma message that is only a file has no empty text line above the file (F46)
+[31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- 0[39m
+[31m+ 1[39m
+
+[36m [2m❯[22m tests/chat-sent-row.test.ts:[2m122:30[22m[39m
+    [90m120|[39m       [35mawait[39m vi[33m.[39m[34mwaitFor[39m([35masync[39m () [33m=>[39m {
+    [90m121|[39m         [35mawait[39m [34mact[39m(settle)[33m;[39m
+    [90m122|[39m         [34mexpect[39m([34moptimistic[39m())[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+    [90m   |[39m                              [31m^[39m
+    [90m123|[39m       })[33m;[39m
+    [90m124|[39m       [34mexpect[39m(host[33m.[39m[34mquerySelector[39m([32m'[data-sending]'[39m))[33m.[39m[34mtoBeNull[39m()[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m3 passed[39m[22m[90m (4)[39m
+[2m      Tests [22m [1m[31m5 failed[39m[22m[2m | [22m[1m[32m3 passed[39m[22m[90m (8)[39m
+[2m   Start at [22m 07:43:28
+[2m   Duration [22m 10.13s[2m (tests 49%, import 30%, transform 16%, environment 5%)[22m
+
+
+::error file=/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/tests/chat-sent-row.test.ts,title=[legacy] tests/chat-sent-row.test.ts > the delete question opened as a message is sent survives its server copy%2C and deletes it,line=122,column=30::AssertionError: expected 1 to be +0 // Object.is equality%0A%0A- Expected%0A+ Received%0A%0A- 0%0A+ 1%0A%0A ❯ tests/chat-sent-row.test.ts:122:30%0A%0A
+
+::error file=/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/tests/chat-sent-row.test.ts,title=[legacy] tests/chat-sent-row.test.ts > the "⋯" menu opened as a message is sent stays open when its server copy arrives,line=122,column=30::AssertionError: expected 1 to be +0 // Object.is equality%0A%0A- Expected%0A+ Received%0A%0A- 0%0A+ 1%0A%0A ❯ tests/chat-sent-row.test.ts:122:30%0A%0A
+
+::error file=/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/tests/chat-sent-row.test.ts,title=[legacy] tests/chat-sent-row.test.ts > an edit opened as a message is sent keeps its typing when the server copy arrives%2C and saves,line=122,column=30::AssertionError: expected 1 to be +0 // Object.is equality%0A%0A- Expected%0A+ Received%0A%0A- 0%0A+ 1%0A%0A ❯ tests/chat-sent-row.test.ts:122:30%0A%0A
+
+::error file=/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/tests/chat-sent-row.test.ts,title=[legacy] tests/chat-sent-row.test.ts > a question that mentions no one says so from the moment it is sent%2C not only once the server answers,line=122,column=30::AssertionError: expected 1 to be +0 // Object.is equality%0A%0A- Expected%0A+ Received%0A%0A- 0%0A+ 1%0A%0A ❯ tests/chat-sent-row.test.ts:122:30%0A%0A
+
+::error file=/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/tests/chat-sent-row.test.ts,title=[legacy] tests/chat-sent-row.test.ts > a message that is only a file has no empty text line above the file (F46),line=122,column=30::AssertionError: expected 1 to be +0 // Object.is equality%0A%0A- Expected%0A+ Received%0A%0A- 0%0A+ 1%0A%0A ❯ tests/chat-sent-row.test.ts:122:30%0A%0A
+
+> atlas-hub@0.1.0 lint
+> npm run typecheck && NODE_OPTIONS=--max-old-space-size=4096 eslint .  --ext ts,tsx --report-unused-disable-directives
+
+
+> atlas-hub@0.1.0 typecheck
+> tsc -b
+
+src/backend/client.ts(807,16): error TS2454: Variable 'answered' is used before being assigned.

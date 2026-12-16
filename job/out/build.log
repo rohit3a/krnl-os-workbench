@@ -1,0 +1,9 @@
+
+> atlas-hub@0.1.0 build
+> npm run typecheck && vite build && node scripts/build-server.mjs
+
+
+> atlas-hub@0.1.0 typecheck
+> tsc -b
+
+src/backend/client.ts(807,16): error TS2454: Variable 'answered' is used before being assigned.

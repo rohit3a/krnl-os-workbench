@@ -1,0 +1,69 @@
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub[39m
+
+[90mstderr[2m | tests/chat-page.test.ts[2m > [22m[2ma channel says its name once, and a project chat is "Project / Chat"
+[22m[39mAn update to ForwardRef(Composer) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ [32m✓[39m [30m[43m legacy [49m[39m tests/chat-page.test.ts [2m([22m[2m1 test[22m[2m)[22m[33m 681[2mms[22m[39m
+   [33m[2m✓[22m[39m a channel says its name once, and a project chat is "Project / Chat"[33m 680[2mms[22m[39m
+ [32m✓[39m [30m[43m legacy [49m[39m tests/chat-channel-gone.test.ts [2m([22m[2m1 test[22m[2m)[22m[33m 891[2mms[22m[39m
+   [33m[2m✓[22m[39m a link to a missing channel is Not found with no composer, and a deleted channel keeps what was typed in it[33m 890[2mms[22m[39m
+ [32m✓[39m [30m[43m legacy [49m[39m tests/chat-edited-marker.test.ts [2m([22m[2m1 test[22m[2m)[22m[33m 725[2mms[22m[39m
+   [33m[2m✓[22m[39m editing a chat message twice renders the final body and exactly one edited marker[33m 724[2mms[22m[39m
+ [31m❯[39m [30m[43m legacy [49m[39m tests/chat-sent-row.test.ts [2m([22m[2m5 tests[22m[2m | [22m[31m5 failed[39m[2m)[22m[33m 7108[2mms[22m[39m
+[31m   [31m×[31m the delete question opened as a message is sent survives its server copy, and deletes it[39m[33m 1775[2mms[22m[39m
+[31m   [31m×[31m the "⋯" menu opened as a message is sent stays open when its server copy arrives[39m[33m 1392[2mms[22m[39m
+[31m   [31m×[31m an edit opened as a message is sent keeps its typing when the server copy arrives, and saves[39m[33m 1327[2mms[22m[39m
+[31m   [31m×[31m a question that mentions no one says so from the moment it is sent, not only once the server answers[39m[33m 1292[2mms[22m[39m
+[31m   [31m×[31m a message that is only a file has no empty text line above the file (F46)[39m[33m 1319[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 5 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m [30m[43m legacy [49m[39m tests/chat-sent-row.test.ts[2m > [22mthe delete question opened as a message is sent survives its server copy, and deletes it
+[41m[1m FAIL [22m[49m [30m[43m legacy [49m[39m tests/chat-sent-row.test.ts[2m > [22mthe "⋯" menu opened as a message is sent stays open when its server copy arrives
+[41m[1m FAIL [22m[49m [30m[43m legacy [49m[39m tests/chat-sent-row.test.ts[2m > [22man edit opened as a message is sent keeps its typing when the server copy arrives, and saves
+[41m[1m FAIL [22m[49m [30m[43m legacy [49m[39m tests/chat-sent-row.test.ts[2m > [22ma question that mentions no one says so from the moment it is sent, not only once the server answers
+[41m[1m FAIL [22m[49m [30m[43m legacy [49m[39m tests/chat-sent-row.test.ts[2m > [22ma message that is only a file has no empty text line above the file (F46)
+[31m[1mAssertionError[22m: expected 1 to be +0 // Object.is equality[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- 0[39m
+[31m+ 1[39m
+
+[36m [2m❯[22m tests/chat-sent-row.test.ts:[2m122:30[22m[39m
+    [90m120|[39m       [35mawait[39m vi[33m.[39m[34mwaitFor[39m([35masync[39m () [33m=>[39m {
+    [90m121|[39m         [35mawait[39m [34mact[39m(settle)[33m;[39m
+    [90m122|[39m         [34mexpect[39m([34moptimistic[39m())[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m
+    [90m   |[39m                              [31m^[39m
+    [90m123|[39m       })[33m;[39m
+    [90m124|[39m       [34mexpect[39m(host[33m.[39m[34mquerySelector[39m([32m'[data-sending]'[39m))[33m.[39m[34mtoBeNull[39m()[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m3 passed[39m[22m[90m (4)[39m
+[2m      Tests [22m [1m[31m5 failed[39m[22m[2m | [22m[1m[32m3 passed[39m[22m[90m (8)[39m
+[2m   Start at [22m 07:43:28
+[2m   Duration [22m 10.13s[2m (tests 49%, import 30%, transform 16%, environment 5%)[22m
+
+
+::error file=/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/tests/chat-sent-row.test.ts,title=[legacy] tests/chat-sent-row.test.ts > the delete question opened as a message is sent survives its server copy%2C and deletes it,line=122,column=30::AssertionError: expected 1 to be +0 // Object.is equality%0A%0A- Expected%0A+ Received%0A%0A- 0%0A+ 1%0A%0A ❯ tests/chat-sent-row.test.ts:122:30%0A%0A
+
+::error file=/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/tests/chat-sent-row.test.ts,title=[legacy] tests/chat-sent-row.test.ts > the "⋯" menu opened as a message is sent stays open when its server copy arrives,line=122,column=30::AssertionError: expected 1 to be +0 // Object.is equality%0A%0A- Expected%0A+ Received%0A%0A- 0%0A+ 1%0A%0A ❯ tests/chat-sent-row.test.ts:122:30%0A%0A
+
+::error file=/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/tests/chat-sent-row.test.ts,title=[legacy] tests/chat-sent-row.test.ts > an edit opened as a message is sent keeps its typing when the server copy arrives%2C and saves,line=122,column=30::AssertionError: expected 1 to be +0 // Object.is equality%0A%0A- Expected%0A+ Received%0A%0A- 0%0A+ 1%0A%0A ❯ tests/chat-sent-row.test.ts:122:30%0A%0A
+
+::error file=/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/tests/chat-sent-row.test.ts,title=[legacy] tests/chat-sent-row.test.ts > a question that mentions no one says so from the moment it is sent%2C not only once the server answers,line=122,column=30::AssertionError: expected 1 to be +0 // Object.is equality%0A%0A- Expected%0A+ Received%0A%0A- 0%0A+ 1%0A%0A ❯ tests/chat-sent-row.test.ts:122:30%0A%0A
+
+::error file=/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/tests/chat-sent-row.test.ts,title=[legacy] tests/chat-sent-row.test.ts > a message that is only a file has no empty text line above the file (F46),line=122,column=30::AssertionError: expected 1 to be +0 // Object.is equality%0A%0A- Expected%0A+ Received%0A%0A- 0%0A+ 1%0A%0A ❯ tests/chat-sent-row.test.ts:122:30%0A%0A
