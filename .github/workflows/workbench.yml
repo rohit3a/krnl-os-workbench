@@ -1,5 +1,5 @@
 name: Workbench
-run-name: "${{ inputs.note || inputs.job }} on ${{ inputs.ref }}"
+run-name: "${{ inputs.job }} ${{ inputs.note }}"
 
 # Runs one script against one commit of KRNL OS on a GitHub-hosted runner and keeps what it writes.
 # It is for checks that the pull request workflows do not run: a browser journey with screenshots,
