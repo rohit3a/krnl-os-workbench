@@ -33,3 +33,23 @@ wb_desktop_deps() {
   sudo apt-get update -q
   sudo apt-get install -y -q libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev librsvg2-dev libdbus-1-dev pkg-config
 }
+
+# The core, built for a local run. Dispatch with rust=true. Sets KRNL_SERVE to the binary.
+wb_core() {
+  wb_core_deps
+  (cd krnl && cargo build --locked -p krnl-api --bin krnl-serve)
+  export KRNL_SERVE=$PWD/krnl/target/debug/krnl-serve
+}
+
+# The desktop UI bundle (hub/dist-desktop) that krnl-serve serves. Needs wb_hub first.
+wb_desktop_ui() { (cd hub && npm run build:desktop); }
+
+# Screens of the desktop UI on a fresh core: `wb_screens --local --width 390 --theme dark STEP...`
+# or `wb_screens --all`. See the head of krnl/tools/screens.mjs for the steps. Needs wb_hub,
+# wb_browser, wb_core and wb_desktop_ui first. Screenshots go to "$WB_OUT/screens" unless --out is given.
+wb_screens() {
+  case " $* " in
+    *" --out "*) node krnl/tools/screens.mjs --core "$KRNL_SERVE" "$@" ;;
+    *) node krnl/tools/screens.mjs --core "$KRNL_SERVE" --out "$WB_OUT/screens" "$@" ;;
+  esac
+}
