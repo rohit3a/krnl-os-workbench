@@ -1,0 +1,6 @@
+fmt: exit 0
+clippy-ws: exit 101
+clippy-desktop: exit 0
+krnld: exit 101
+api-socket: exit 0
+desktop: exit 0
