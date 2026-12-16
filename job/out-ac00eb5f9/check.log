@@ -1,0 +1,490 @@
+    Updating crates.io index
+    Checking krnl-core v0.1.0 (D:\a\krnl-os-workbench\krnl-os-workbench\repo\krnl\crates\krnl-core)
+    Checking hyper v1.12.0
+   Compiling openssl-sys v0.9.118
+    Checking tower-layer v0.3.3
+   Compiling unicode-xid v0.2.6
+   Compiling derive_more-impl v2.1.1
+    Checking windows-core v0.62.2
+    Checking hyper-util v0.1.21
+    Checking windows-sys v0.60.2
+   Compiling libsqlite3-sys v0.38.2
+    Checking tokio-rustls v0.26.6
+    Checking sync_wrapper v1.0.2
+    Checking ryu v1.0.23
+    Checking keyring v3.6.3
+    Checking signature v3.0.0
+    Checking tower v0.5.3
+    Checking tempfile v3.27.0
+    Checking sha2 v0.11.1
+    Checking hashlink v0.12.2
+    Checking windows-threading v0.2.1
+    Checking fallible-iterator v0.3.0
+    Checking fallible-streaming-iterator v0.1.9
+    Checking data-encoding v2.11.1
+   Compiling unicase v2.10.0
+   Compiling mime_guess v2.0.5
+    Checking windows-future v0.3.2
+    Checking krnl-keys v0.1.0 (D:\a\krnl-os-workbench\krnl-os-workbench\repo\krnl\crates\krnl-keys)
+    Checking serde_urlencoded v0.7.1
+    Checking windows-collections v0.3.2
+    Checking windows-numerics v0.3.1
+    Checking hmac v0.12.1
+    Checking universal-hash v0.6.1
+   Compiling winnow v1.0.5
+    Checking hmac v0.13.0
+    Checking windows v0.62.2
+   Compiling toml_datetime v1.1.2+spec-1.1.0
+   Compiling crossbeam-utils v0.8.23
+    Checking http-range-header v0.4.2
+   Compiling toml_parser v1.1.5+spec-1.1.0
+    Checking tower-http v0.6.11
+    Checking polyval v0.7.3
+    Checking aead v0.6.1
+   Compiling crc32fast v1.5.4
+   Compiling equivalent v1.0.3
+   Compiling hashbrown v0.17.1
+    Checking lazy_static v1.5.1
+    Checking ghash v0.6.0
+    Checking aes v0.9.4
+   Compiling indexmap v2.14.2
+    Checking ctr v0.10.1
+    Checking parking_lot_core v0.9.12
+   Compiling siphasher v1.0.4
+   Compiling phf_shared v0.13.1
+    Checking aes-gcm v0.11.1
+    Checking webpki-roots v1.0.11
+    Checking regex v1.13.1
+    Checking sharded-slab v0.1.7
+    Checking matchers v0.2.0
+    Checking tracing-log v0.2.0
+    Checking nu-ansi-term v0.50.3
+    Checking thread_local v1.1.10
+   Compiling fastrand v2.5.0
+    Checking tracing-subscriber v0.3.23
+   Compiling phf_generator v0.13.1
+    Checking arrayvec v0.7.8
+   Compiling stable_deref_trait v1.2.1
+   Compiling time-macros v0.2.32
+    Checking time-core v0.1.9
+   Compiling cfg_aliases v0.2.2
+   Compiling windows-link v0.2.1
+    Checking powerfmt v0.2.1
+    Checking deranged v0.5.9
+    Checking num-conv v0.2.2
+    Checking chacha20 v0.10.2
+    Checking event-listener v5.4.2
+   Compiling zerofrom v0.1.8
+   Compiling smallvec v1.16.4
+    Checking time v0.3.55
+   Compiling heck v0.5.0
+   Compiling yoke v0.8.4
+    Checking event-listener-strategy v0.5.4
+    Checking hashbrown v0.14.5
+    Checking dashmap v6.2.1
+    Checking async-lock v3.5.0
+    Checking smallstr v0.3.1
+   Compiling async-trait v0.1.92
+    Checking unicode-id v0.3.7
+    Checking alloc-no-stdlib v3.0.0
+    Checking alloc-stdlib v0.3.0
+    Checking markdown v1.0.0
+    Checking yrs v0.26.0
+   Compiling zerovec v0.11.9
+   Compiling curve25519-dalek v5.1.0
+   Compiling serde v1.0.229
+    Checking adler2 v2.0.1
+    Checking simd-adler32 v0.3.10
+    Checking miniz_oxide v0.9.1
+    Checking brotli-decompressor v6.2.0
+   Compiling phf_macros v0.13.1
+   Compiling curve25519-dalek-derive v0.1.1
+   Compiling memchr v2.8.3
+    Checking zlib-rs v0.6.8
+    Checking flate2 v1.1.10
+    Checking krnl-docs v0.1.0 (D:\a\krnl-os-workbench\krnl-os-workbench\repo\krnl\crates\krnl-docs)
+    Checking crypto-bigint v0.7.10
+    Checking rand_core v0.9.5
+    Checking ff v0.14.0
+   Compiling typeid v1.0.3
+    Checking rand_chacha v0.9.0
+   Compiling tinystr v0.8.5
+   Compiling phf_codegen v0.13.1
+   Compiling thiserror v2.0.21
+   Compiling ident_case v1.0.1
+   Compiling itoa v1.0.18
+   Compiling strsim v0.11.1
+   Compiling litemap v0.8.3
+   Compiling writeable v0.6.4
+   Compiling darling_core v0.24.1
+   Compiling icu_locale_core v2.4.0
+    Checking rand v0.9.5
+    Checking group v0.14.0
+   Compiling potential_utf v0.1.6
+   Compiling zerotrie v0.2.5
+   Compiling windows-sys v0.61.2
+   Compiling zstd-sys v2.2.0+zstd.1.6.0
+    Checking sha1 v0.10.7
+    Checking schannel v0.1.30
+    Checking sponge-cursor v0.1.0
+    Checking keccak v0.2.2
+   Compiling erased-serde v0.4.11
+    Checking rustls-native-certs v0.8.5
+    Checking tungstenite v0.29.0
+   Compiling darling_macro v0.24.1
+   Compiling icu_provider v2.4.0
+   Compiling icu_collections v2.4.0
+    Checking hyper-rustls v0.27.10
+    Checking sec1 v0.8.1
+    Checking rustls-platform-verifier v0.7.1
+   Compiling new_debug_unreachable v1.0.6
+   Compiling scopeguard v1.2.0
+   Compiling lock_api v0.4.14
+    Checking reqwest v0.13.5
+    Checking elliptic-curve v0.14.3
+   Compiling darling v0.24.1
+    Checking tokio-tungstenite v0.29.0
+    Checking primefield v0.14.0
+   Compiling phf v0.13.1
+   Compiling string_cache_codegen v0.6.1
+    Checking axum-core v0.5.6
+   Compiling icu_normalizer_data v2.4.0
+   Compiling icu_properties_data v2.4.0
+    Checking serde_path_to_error v0.1.20
+    Checking matchit v0.8.4
+   Compiling serde_json v1.0.157
+   Compiling zstd-safe v7.4.2
+   Compiling precomputed-hash v0.1.1
+    Checking axum v0.8.9
+   Compiling icu_properties v2.4.0
+   Compiling icu_normalizer v2.4.0
+   Compiling web_atoms v0.2.6
+   Compiling parking_lot v0.12.5
+    Checking wnaf v0.14.1
+   Compiling serde_with_macros v3.24.0
+    Checking shake v0.1.0
+    Checking sha3 v0.12.0
+    Checking rfc6979 v0.6.0
+    Checking module-lattice v0.2.4
+    Checking kem v0.3.0
+   Compiling zmij v1.0.23
+    Checking typed-path v0.13.0
+    Checking jiff-tzdb v0.1.9
+    Checking jiff-tzdb-platform v0.1.3
+    Checking zip v9.4.0
+    Checking ml-kem v0.3.4
+    Checking ecdsa v0.17.1
+    Checking primeorder v0.14.0
+   Compiling string_cache v0.9.0
+   Compiling idna_adapter v1.2.2
+    Checking x25519-dalek v3.0.0
+    Checking poly1305 v0.9.1
+   Compiling serde_spanned v1.1.2
+    Checking jiff-core v0.1.2
+   Compiling percent-encoding v2.3.2
+   Compiling dtoa v1.0.11
+   Compiling toml_writer v1.2.0+spec-1.1.0
+    Checking ctor v1.0.13
+   Compiling bitflags v2.13.2
+   Compiling log v0.4.35
+    Checking jiff v0.2.39
+   Compiling toml v1.2.0+spec-1.1.0
+   Compiling dtoa-short v0.3.5
+   Compiling form_urlencoded v1.2.3
+    Checking chacha20poly1305 v0.11.0
+    Checking x-wing v0.1.1
+   Compiling idna v1.1.0
+    Checking p256 v0.14.0
+    Checking zstd v0.13.6
+    Checking krnl-mcp v0.1.0 (D:\a\krnl-os-workbench\krnl-os-workbench\repo\krnl\crates\krnl-mcp)
+   Compiling tendril v0.5.1
+    Checking turboshake v0.7.1
+   Compiling selectors v0.38.0
+   Compiling aho-corasick v1.1.5
+    Checking hkdf v0.13.0
+    Checking derive_more v2.1.1
+   Compiling indexmap v1.9.3
+   Compiling uuid v1.29.0
+   Compiling cssparser-macros v0.7.1
+   Compiling regex-syntax v0.8.11
+   Compiling camino v1.2.6
+   Compiling cssparser v0.37.0
+    Checking hpke v0.15.1
+   Compiling markup5ever v0.39.0
+   Compiling url v2.5.9
+   Compiling regex-automata v0.4.18
+   Compiling winapi-util v0.1.11
+    Checking rand v0.10.3
+   Compiling servo_arc v0.4.3
+   Compiling spez v0.1.2
+   Compiling serde_derive_internals v0.29.1
+   Compiling n0-error-macros v1.0.1
+   Compiling web-time v1.1.0
+   Compiling fnv v1.0.7
+   Compiling schemars v0.8.22
+   Compiling bit-vec v0.8.0
+   Compiling hashbrown v0.12.3
+   Compiling rustc-hash v2.1.3
+   Compiling bit-set v0.8.0
+   Compiling cfb v0.14.0
+    Checking n0-error v1.0.1
+   Compiling schemars_derive v0.8.22
+   Compiling same-file v1.0.6
+   Compiling html5ever v0.39.0
+   Compiling jsonptr v0.7.1
+   Compiling cargo-platform v0.1.9
+   Compiling quick-xml v0.42.0
+   Compiling n0-future v0.3.2
+    Checking serdect v0.4.3
+   Compiling pin-project-internal v1.1.13
+   Compiling dyn-clone v1.0.20
+   Compiling dunce v1.0.5
+    Checking diatomic-waker v0.2.3
+   Compiling tauri-utils v2.10.2
+   Compiling foldhash v0.2.0
+    Checking fixedbitset v0.5.7
+    Checking cordyceps v0.3.5
+   Compiling bytes v1.12.1
+   Compiling winapi v0.3.9
+   Compiling base64 v0.23.1
+    Checking spin v0.10.1
+    Checking futures-buffered v0.2.14
+   Compiling http v1.5.0
+   Compiling plist v1.10.3
+    Checking pin-project v1.1.13
+   Compiling dom_query v0.28.0
+    Checking ed25519 v3.0.0
+   Compiling json-patch v4.2.0
+   Compiling brotli v9.1.1
+   Compiling cargo_metadata v0.19.2
+   Compiling walkdir v2.5.0
+   Compiling serde-untagged v0.1.9
+   Compiling infer v0.22.0
+   Compiling urlpattern v0.6.0
+   Compiling serde_with v3.24.0
+   Compiling heapless v0.7.17
+    Checking futures-lite v2.6.1
+    Checking inout v0.1.4
+   Compiling anyhow v1.0.104
+   Compiling syn v1.0.109
+   Compiling glob v0.3.4
+    Checking cipher v0.4.4
+    Checking ed25519-dalek v3.0.0
+   Compiling noq-udp v1.4.0
+    Checking hash32 v0.2.1
+    Checking spin v0.9.9
+    Checking universal-hash v0.5.1
+   Compiling blake3 v1.8.7
+   Compiling portable-atomic v1.15.0
+    Checking opaque-debug v0.3.1
+    Checking polyval v0.6.2
+   Compiling toml_edit v0.25.18+spec-1.1.0
+    Checking futures-executor v0.3.34
+    Checking cobs v0.3.0
+   Compiling vswhom-sys v0.1.3
+   Compiling slotmap v1.1.1
+   Compiling postcard-derive v0.2.2
+    Checking constant_time_eq v0.4.2
+   Compiling ipconfig v0.3.4
+   Compiling cfg_aliases v0.1.1
+   Compiling thiserror v1.0.69
+    Checking postcard v1.1.3
+   Compiling nix v0.28.0
+   Compiling data-encoding-macro-internal v0.1.19
+    Checking futures v0.3.34
+   Compiling proc-macro-crate v3.5.0
+    Checking ghash v0.5.1
+   Compiling libc v0.2.191
+    Checking ctr v0.9.2
+    Checking aes v0.8.4
+    Checking hex-conservative v0.2.3
+    Checking aead v0.5.2
+   Compiling thiserror-impl v1.0.69
+   Compiling netdev v0.45.1
+   Compiling winreg v0.10.1
+   Compiling n0-dns-resolver v0.1.0
+    Checking widestring v1.2.1
+   Compiling ntapi v0.4.3
+    Checking aes-gcm v0.10.3
+    Checking bitcoin_hashes v0.14.101
+   Compiling num_enum_derive v0.7.6
+    Checking data-encoding-macro v0.1.21
+   Compiling strum_macros v0.28.0
+   Compiling iroh-metrics-derive v1.0.1
+   Compiling netwatch v0.19.3
+   Compiling noq v1.4.0
+   Compiling iroh-dns v1.4.1
+    Checking chrono v0.4.45
+    Checking lru v0.18.5
+    Checking simple-dns v0.12.0
+   Compiling enum-assoc v1.4.2
+    Checking rand_pcg v0.10.2
+    Checking identity-hash v0.1.0
+    Checking sorted-index-buffer v0.2.1
+    Checking mac-addr v0.3.0
+    Checking lru-slab v0.1.3
+    Checking xml-rs v0.8.29
+    Checking noq-proto v1.4.0
+    Checking xmltree v0.10.3
+    Checking strum v0.28.0
+    Checking wmi v0.18.4
+    Checking iroh-metrics v1.0.2
+    Checking n0-watcher v1.0.1
+    Checking iroh-base v1.4.1
+    Checking num_enum v0.7.6
+    Checking bip39 v3.0.0
+   Compiling vswhom v0.1.0
+    Checking filedescriptor v0.8.3
+   Compiling winreg v0.56.0
+   Compiling iroh-relay v1.4.1
+    Checking vte v0.15.0
+    Checking shared_library v0.1.9
+    Checking attohttpc v0.30.1
+    Checking tokio-stream v0.1.19
+    Checking serial2 v0.2.39
+    Checking downcast-rs v1.2.1
+    Checking simdutf8 v0.1.5
+    Checking unicode-width v0.2.3
+    Checking bitflags v1.3.2
+    Checking shell-words v1.1.1
+   Compiling option-ext v0.2.0
+    Checking sha1_smol v1.0.1
+    Checking portable-pty v0.9.0
+    Checking sysinfo v0.38.4
+    Checking tokio-websockets v0.13.3
+   Compiling dirs-sys v0.5.0
+    Checking vt100 v0.18.1
+    Checking igd-next v0.17.1
+   Compiling embed-resource v3.0.12
+   Compiling iroh v1.4.1
+    Checking serde_bytes v0.11.19
+    Checking seize v0.5.1
+    Checking papaya v0.2.5
+    Checking portmapper v0.19.3
+   Compiling tauri-winres v0.3.7
+   Compiling dirs v7.0.0
+    Checking krnl-identity v0.1.0 (D:\a\krnl-os-workbench\krnl-os-workbench\repo\krnl\crates\krnl-identity)
+   Compiling cargo_toml v1.0.1
+    Checking backon v1.6.0
+   Compiling static_vcruntime v3.0.0
+    Checking krnld v0.1.0 (D:\a\krnl-os-workbench\krnl-os-workbench\repo\krnl\crates\krnld)
+   Compiling tauri-build v2.7.4
+    Checking raw-window-handle v0.6.2
+   Compiling tauri-plugin v2.7.2
+   Compiling webview2-com-sys v0.39.1
+   Compiling tauri v2.12.5
+   Compiling cookie v0.18.4
+    Checking dpi v0.1.2
+   Compiling miniz_oxide v0.8.9
+   Compiling fdeflate v0.3.7
+   Compiling webview2-com-macros v0.8.1
+    Checking windows-version v0.1.7
+   Compiling png v0.18.1
+   Compiling digest v0.10.7
+    Checking webview2-com v0.39.1
+    Checking crossbeam-channel v0.5.17
+    Checking semver v1.0.28
+   Compiling tauri-runtime v2.12.2
+   Compiling wry v0.57.1
+   Compiling byteorder v1.5.0
+   Compiling cpufeatures v0.2.17
+   Compiling ico v0.6.0
+   Compiling sha2 v0.10.9
+   Compiling tauri-runtime-wry v2.12.3
+   Compiling muda v0.20.0
+    Checking unicode-segmentation v1.13.3
+    Checking hmac-sha256 v1.1.15
+    Checking standardwebhooks v1.3.0
+    Checking tao v0.37.2
+   Compiling tauri-codegen v2.7.4
+   Compiling tauri-plugin-fs v2.7.1
+    Checking softbuffer v0.4.8
+    Checking keyboard-types v0.8.3
+   Compiling serialize-to-javascript-impl v0.1.2
+    Checking serialize-to-javascript v0.1.2
+   Compiling tauri-macros v2.7.4
+    Checking window-vibrancy v0.8.1
+   Compiling serde_repr v0.1.21
+   Compiling tauri-plugin-dialog v2.8.4
+   Compiling tauri-plugin-updater v2.14.1
+   Compiling rfd v0.17.2
+   Compiling krnl-desktop v0.1.0 (D:\a\krnl-os-workbench\krnl-os-workbench\repo\krnl\crates\krnl-desktop)
+    Checking filetime v0.2.29
+    Checking minisign-verify v0.3.0
+    Checking tar v0.4.46
+warning: methods `flag`, `flag_all`, `has`, and `dirs` are never used
+   --> crates\krnld\src\main.rs:118:8
+    |
+ 94 | impl Args {
+    | --------- methods in this implementation
+...
+118 |     fn flag(&self, name: &str) -> Option<&str> {
+    |        ^^^^
+...
+123 |     fn flag_all(&self, name: &str) -> Vec<&str> {
+    |        ^^^^^^^^
+...
+127 |     fn has(&self, name: &str) -> bool {
+    |        ^^^
+...
+133 |     fn dirs(&self) -> anyhow::Result<Dirs> {
+    |        ^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `krnld` (bin "krnld" test) generated 1 warning
+warning: `krnld` (bin "krnld") generated 1 warning (1 duplicate)
+    Checking rusqlite v0.40.2
+    Checking krnl-store v0.1.0 (D:\a\krnl-os-workbench\krnl-os-workbench\repo\krnl\crates\krnl-store)
+    Checking krnl-api v0.1.0 (D:\a\krnl-os-workbench\krnl-os-workbench\repo\krnl\crates\krnl-api)
+    Checking krnl-import v0.1.0 (D:\a\krnl-os-workbench\krnl-os-workbench\repo\krnl\crates\krnl-import)
+    Checking krnl-sync v0.1.0 (D:\a\krnl-os-workbench\krnl-os-workbench\repo\krnl\crates\krnl-sync)
+    Checking krnl-cloud v0.1.0 (D:\a\krnl-os-workbench\krnl-os-workbench\repo\krnl\crates\krnl-cloud)
+warning: variable does not need to be mutable
+   --> crates\krnl-cloud\src\ops\backup.rs:402:13
+    |
+402 |         let mut builder = DirBuilder::new();
+    |             ----^^^^^^^
+    |             |
+    |             help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: `krnl-cloud` (lib) generated 1 warning (run `cargo fix --lib -p krnl-cloud` to apply 1 suggestion)
+warning: `krnl-cloud` (lib test) generated 1 warning (1 duplicate)
+warning: method `watch` is never used
+   --> crates\krnl-desktop\src\connectors\supervisor.rs:104:19
+    |
+ 85 | impl Supervisor {
+    | --------------- method in this implementation
+...
+104 |     pub(crate) fn watch(&self) -> watch::Receiver<State> {
+    |                   ^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `quick` is never used
+   --> crates\krnl-desktop\src\connectors\supervisor.rs:276:8
+    |
+276 |     fn quick() -> Backoff {
+    |        ^^^^^
+
+warning: `krnl-desktop` (bin "krnl-desktop" test) generated 2 warnings
+warning: unused variable: `bundle`
+   --> crates\krnl-api\src\snapshot\tests.rs:629:13
+    |
+629 |     let (_, bundle) = small_workspace(dir);
+    |             ^^^^^^ help: if this is intentional, prefix it with an underscore: `_bundle`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `healthz_status` is never used
+    --> crates\krnl-api\src\lib.rs:2102:14
+     |
+2102 |     async fn healthz_status<S>(mut io: S, host: &str) -> u16
+     |              ^^^^^^^^^^^^^^
+     |
+     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `krnl-api` (lib test) generated 2 warnings (run `cargo fix --lib -p krnl-api --tests` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 9m 31s

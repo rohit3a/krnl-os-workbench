@@ -1,6 +1,10 @@
 #!/usr/bin/env bash
-# The default job: the verify skill's dogfood journey. A job branch replaces this folder.
-set -euo pipefail
+# C1 on Windows: everything still builds where the app runs no krnld.
+set +e
 . "$WB_HOME/lib/wb.sh"
-wb_verify_setup
-node "$V" dogfood
+mkdir -p hub/dist-desktop
+cd krnl
+step() { local name=$1; shift; "$@" > "$WB_OUT/$name.log" 2>&1; local code=$?; echo "$name: exit $code" | tee -a "$WB_OUT/summary.txt"; tail -n 60 "$WB_OUT/$name.log"; }
+export OPENSSL_SRC_PERL="C:\\Strawberry\\perl\\bin\\perl.exe"
+step check cargo check --workspace --all-targets --locked
+cat "$WB_OUT/summary.txt"

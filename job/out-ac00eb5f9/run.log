@@ -1,0 +1,62 @@
+check: exit 0
+    |        ^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `krnld` (bin "krnld" test) generated 1 warning
+warning: `krnld` (bin "krnld") generated 1 warning (1 duplicate)
+    Checking rusqlite v0.40.2
+    Checking krnl-store v0.1.0 (D:\a\krnl-os-workbench\krnl-os-workbench\repo\krnl\crates\krnl-store)
+    Checking krnl-api v0.1.0 (D:\a\krnl-os-workbench\krnl-os-workbench\repo\krnl\crates\krnl-api)
+    Checking krnl-import v0.1.0 (D:\a\krnl-os-workbench\krnl-os-workbench\repo\krnl\crates\krnl-import)
+    Checking krnl-sync v0.1.0 (D:\a\krnl-os-workbench\krnl-os-workbench\repo\krnl\crates\krnl-sync)
+    Checking krnl-cloud v0.1.0 (D:\a\krnl-os-workbench\krnl-os-workbench\repo\krnl\crates\krnl-cloud)
+warning: variable does not need to be mutable
+   --> crates\krnl-cloud\src\ops\backup.rs:402:13
+    |
+402 |         let mut builder = DirBuilder::new();
+    |             ----^^^^^^^
+    |             |
+    |             help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: `krnl-cloud` (lib) generated 1 warning (run `cargo fix --lib -p krnl-cloud` to apply 1 suggestion)
+warning: `krnl-cloud` (lib test) generated 1 warning (1 duplicate)
+warning: method `watch` is never used
+   --> crates\krnl-desktop\src\connectors\supervisor.rs:104:19
+    |
+ 85 | impl Supervisor {
+    | --------------- method in this implementation
+...
+104 |     pub(crate) fn watch(&self) -> watch::Receiver<State> {
+    |                   ^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `quick` is never used
+   --> crates\krnl-desktop\src\connectors\supervisor.rs:276:8
+    |
+276 |     fn quick() -> Backoff {
+    |        ^^^^^
+
+warning: `krnl-desktop` (bin "krnl-desktop" test) generated 2 warnings
+warning: unused variable: `bundle`
+   --> crates\krnl-api\src\snapshot\tests.rs:629:13
+    |
+629 |     let (_, bundle) = small_workspace(dir);
+    |             ^^^^^^ help: if this is intentional, prefix it with an underscore: `_bundle`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `healthz_status` is never used
+    --> crates\krnl-api\src\lib.rs:2102:14
+     |
+2102 |     async fn healthz_status<S>(mut io: S, host: &str) -> u16
+     |              ^^^^^^^^^^^^^^
+     |
+     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `krnl-api` (lib test) generated 2 warnings (run `cargo fix --lib -p krnl-api --tests` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 9m 31s
+check: exit 0
