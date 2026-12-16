@@ -1,0 +1,9 @@
+
+> atlas-hub@0.1.0 lint
+> npm run typecheck && NODE_OPTIONS=--max-old-space-size=4096 eslint .  --ext ts,tsx --report-unused-disable-directives
+
+
+> atlas-hub@0.1.0 typecheck
+> tsc -b
+
+src/backend/client.ts(807,16): error TS2454: Variable 'answered' is used before being assigned.
