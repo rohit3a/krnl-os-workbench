@@ -1,0 +1,15 @@
+   Compiling krnl-core v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-core)
+   Compiling krnl-keys v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-keys)
+   Compiling krnl-mcp v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-mcp)
+   Compiling krnl-store v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-store)
+   Compiling krnl-docs v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-docs)
+   Compiling krnl-import v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-import)
+   Compiling krnl-api v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-api)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3m 45s
+     Running unittests src/lib.rs (target/debug/deps/krnl_api-a640e15f3afd105b)
+
+running 1 test
+test tests::the_cores_socket_answers_as_the_core_whatever_host_it_is_asked_for ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2772 filtered out; finished in 1.13s
+

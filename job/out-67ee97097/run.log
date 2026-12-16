@@ -1,0 +1,109 @@
+krnld: exit 101
+test the_session_list_follows_a_session_to_its_end ... ok
+test typed_input_reaches_the_terminal ... ok
+test viewers_see_who_else_is_watching ... ok
+test nothing_a_leftover_prints_comes_after_exited ... ok
+test detaching_never_stops_a_session_and_reattaching_resumes_exactly ... ok
+
+test result: ok. 23 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.66s
+
+     Running tests/update.rs (target/debug/deps/update-813ea367d69e64f9)
+
+running 23 tests
+test a_krnld_is_idle_only_once_its_last_sessions_end_is_saved ... ok
+test a_krnld_replacing_itself_and_a_hold_from_outside_shut_each_other_out ... ok
+test a_failed_pressed_refresh_waits_for_retry_instead_of_installing_a_stale_release ... ok
+test a_krnld_that_cannot_be_written_beside_is_left_as_it_was ... ok
+test a_krnld_takes_a_release_once_no_session_is_running_and_starts_none_meanwhile ... ok
+test a_new_krnld_that_does_not_run_here_as_its_version_changes_nothing ... ok
+test a_newer_release_signed_for_its_version_takes_the_place_of_krnld ... ok
+test a_pending_update_press_is_recovered_across_a_restart ... ok
+test a_press_during_binary_validation_prevents_the_older_install ... ok
+test a_krnld_whose_last_sessions_end_could_not_be_saved_stays_busy_until_it_is ... ok
+test a_release_not_signed_by_the_key_for_its_own_version_is_refused ... ok
+test a_release_that_is_not_newer_is_not_taken ... ok
+test a_failed_update_is_tried_again_three_times_and_then_left_to_the_next_scheduled_check ... ok
+test a_run_still_being_reported_keeps_krnld_from_being_replaced ... ok
+test a_second_press_while_a_release_waits_takes_a_newer_one ... ok
+test after_update_is_pressed_new_runs_wait_until_the_release_is_in ... ok
+test an_update_acknowledgement_retries_without_another_press ... ok
+test a_pressed_retry_checks_again_while_a_scheduled_release_waits_for_idle ... ok
+test a_scheduled_check_does_not_call_off_a_pressed_update_waiting_to_be_tried_again ... ok
+test an_update_press_waits_for_a_durable_request_then_retries_without_another_poll ... ok
+test krnld_update_checks_and_takes_only_releases_signed_by_krnls_key ... ok
+test becoming_idle_and_receiving_a_second_press_together_applies_the_newer_release ... ok
+test with_automatic_updates_off_a_scheduled_check_only_says_a_release_is_out_and_update_takes_it ... ok
+
+test result: ok. 23 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.62s
+
+error: 2 targets failed:
+    `-p krnld --lib`
+    `-p krnld --test pair`
+api-socket: exit 0
+   Compiling crypto-bigint v0.7.10
+   Compiling krnl-core v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-core)
+   Compiling krnl-keys v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-keys)
+   Compiling krnl-mcp v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-mcp)
+   Compiling krnl-store v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-store)
+   Compiling krnl-docs v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-docs)
+   Compiling primefield v0.14.0
+   Compiling elliptic-curve v0.14.3
+   Compiling wnaf v0.14.1
+   Compiling rfc6979 v0.6.0
+   Compiling ecdsa v0.17.1
+   Compiling primeorder v0.14.0
+   Compiling p256 v0.14.0
+   Compiling krnl-import v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-import)
+   Compiling krnl-api v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-api)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4m 25s
+     Running unittests src/lib.rs (target/debug/deps/krnl_api-a640e15f3afd105b)
+
+running 1 test
+test tests::the_cores_socket_answers_as_the_core_whatever_host_it_is_asked_for ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2772 filtered out; finished in 1.17s
+
+desktop: exit 101
+
+running 17 tests
+test core_socket::tests::the_socket_sits_beside_the_database_unless_that_path_is_too_long ... ok
+test local_runner::tests::a_build_without_krnld_says_so ... ok
+test core_socket::tests::only_this_account_can_reach_the_socket_and_the_last_launchs_is_replaced ... FAILED
+test core_socket::tests::anything_else_in_the_sockets_place_is_refused ... ok
+test local_runner::tests::a_launch_on_another_profile_names_a_service_of_its_own ... ok
+test local_runner::tests::a_new_pairing_reaches_this_core_only_through_its_socket ... ok
+test local_runner::tests::a_socket_path_too_long_for_unix_goes_in_a_short_folder ... ok
+test local_runner::tests::a_pairing_an_older_app_made_is_given_the_socket_and_its_service_installed_again ... ok
+test local_runner::tests::another_workspace_cannot_start_the_krnld_paired_with_the_first ... ok
+test local_runner::tests::a_stale_pairing_left_at_an_old_port_is_removed ... ok
+test local_runner::tests::started_with_the_app_again_only_when_it_ran_with_the_app ... ok
+test local_runner::tests::it_pairs_with_this_core_then_runs_and_stops_krnld ... ok
+test local_runner::tests::starting_krnld_paired_without_the_socket_gives_it_the_socket_first ... ok
+test local_runner::tests::the_pairing_code_goes_to_krnld_on_stdin_never_in_its_command_line ... ok
+test local_runner::tests::when_the_core_moves_port_the_pairing_and_the_service_move_with_it ... ok
+test local_runner::tests::a_krnld_that_keeps_failing_is_shown_with_its_reason_and_left_stopped ... ok
+test local_runner::tests::starting_while_a_slow_stop_finishes_still_leaves_krnld_running ... ok
+
+failures:
+
+---- core_socket::tests::only_this_account_can_reach_the_socket_and_the_last_launchs_is_replaced stdout ----
+
+thread 'core_socket::tests::only_this_account_can_reach_the_socket_and_the_last_launchs_is_replaced' (63521) panicked at crates/krnl-desktop/src/core_socket.rs:174:33:
+called `Result::unwrap()` on an `Err` value: could not listen on /var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/krnl-desktop-20695-core-socket-1797410306900877000/krnld/core.sock
+
+Caused by:
+    path must be shorter than SUN_LEN
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    core_socket::tests::only_this_account_can_reach_the_socket_and_the_last_launchs_is_replaced
+
+test result: FAILED. 16 passed; 1 failed; 0 ignored; 0 measured; 188 filtered out; finished in 13.76s
+
+error: test failed, to rerun pass `-p krnl-desktop --bin krnl-desktop`
+error: 1 target failed:
+    `-p krnl-desktop --bin krnl-desktop`
+krnld: exit 101
+api-socket: exit 0
+desktop: exit 101

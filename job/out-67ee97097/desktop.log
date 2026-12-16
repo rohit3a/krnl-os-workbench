@@ -1,0 +1,270 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling serde_core v1.0.229
+   Compiling bitflags v2.13.2
+   Compiling siphasher v1.0.4
+   Compiling phf_shared v0.13.1
+   Compiling fastrand v2.5.0
+   Compiling phf_generator v0.13.1
+   Compiling stable_deref_trait v1.2.1
+   Compiling quote v1.0.47
+   Compiling syn v3.0.9
+   Compiling syn v2.0.119
+   Compiling serde v1.0.229
+   Compiling smallvec v1.16.4
+   Compiling num-conv v0.2.2
+   Compiling time-core v0.1.9
+   Compiling phf_codegen v0.13.1
+   Compiling litemap v0.8.3
+   Compiling ident_case v1.0.1
+   Compiling serde_json v1.0.157
+   Compiling powerfmt v0.2.1
+   Compiling deranged v0.5.9
+   Compiling synstructure v0.14.0
+   Compiling phf_macros v0.13.1
+   Compiling writeable v0.6.4
+   Compiling zerofrom-derive v0.1.8
+   Compiling yoke-derive v0.8.4
+   Compiling serde_derive v1.0.229
+   Compiling zerovec-derive v0.11.7
+   Compiling displaydoc v0.2.7
+   Compiling thiserror-impl v2.0.21
+   Compiling zerofrom v0.1.8
+   Compiling yoke v0.8.4
+   Compiling zerovec v0.11.9
+   Compiling thiserror v2.0.21
+   Compiling tinystr v0.8.5
+   Compiling strsim v0.11.1
+   Compiling typeid v1.0.3
+   Compiling winnow v1.0.5
+   Compiling darling_core v0.24.1
+   Compiling icu_locale_core v2.4.0
+   Compiling toml_parser v1.1.5+spec-1.1.0
+   Compiling potential_utf v0.1.6
+   Compiling zerotrie v0.2.5
+   Compiling toml_writer v1.2.0+spec-1.1.0
+   Compiling erased-serde v0.4.11
+   Compiling icu_provider v2.4.0
+   Compiling icu_collections v2.4.0
+   Compiling new_debug_unreachable v1.0.6
+   Compiling fnv v1.0.7
+   Compiling web-time v1.1.0
+   Compiling objc2-encode v4.1.0
+   Compiling darling_macro v0.24.1
+   Compiling darling v0.24.1
+   Compiling phf v0.13.1
+   Compiling parking_lot_core v0.9.12
+   Compiling string_cache_codegen v0.6.1
+   Compiling objc2-exception-helper v0.1.1
+   Compiling precomputed-hash v0.1.1
+   Compiling web_atoms v0.2.6
+   Compiling parking_lot v0.12.5
+   Compiling serde_with_macros v3.24.0
+   Compiling icu_normalizer v2.4.0
+   Compiling icu_properties v2.4.0
+   Compiling semver v1.0.28
+   Compiling quick-xml v0.42.0
+   Compiling string_cache v0.9.0
+   Compiling idna_adapter v1.2.2
+   Compiling toml_datetime v1.1.2+spec-1.1.0
+   Compiling serde_spanned v1.1.2
+   Compiling dtoa v1.0.11
+   Compiling dunce v1.0.5
+   Compiling percent-encoding v2.3.2
+   Compiling objc2 v0.6.5
+   Compiling same-file v1.0.6
+   Compiling form_urlencoded v1.2.3
+   Compiling walkdir v2.5.0
+   Compiling dtoa-short v0.3.5
+   Compiling toml v1.2.0+spec-1.1.0
+   Compiling uuid v1.29.0
+   Compiling idna v1.1.0
+   Compiling tendril v0.5.1
+   Compiling cssparser-macros v0.7.1
+   Compiling derive_more-impl v2.1.1
+   Compiling selectors v0.38.0
+   Compiling indexmap v1.9.3
+   Compiling camino v1.2.6
+   Compiling glob v0.3.4
+   Compiling derive_more v2.1.1
+   Compiling cssparser v0.37.0
+   Compiling markup5ever v0.39.0
+   Compiling url v2.5.9
+   Compiling swift-rs v1.0.9
+   Compiling serde_derive_internals v0.29.1
+   Compiling regex-automata v0.4.18
+   Compiling servo_arc v0.4.3
+   Compiling hashbrown v0.12.3
+   Compiling hashbrown v0.17.1
+   Compiling rustc-hash v2.1.3
+   Compiling bit-vec v0.8.0
+   Compiling schemars v0.8.22
+   Compiling bit-set v0.8.0
+   Compiling indexmap v2.14.2
+   Compiling regex v1.13.1
+   Compiling schemars_derive v0.8.22
+   Compiling html5ever v0.39.0
+   Compiling cfb v0.14.0
+   Compiling jsonptr v0.7.1
+   Compiling brotli-decompressor v6.2.0
+   Compiling cargo-platform v0.1.9
+   Compiling time v0.3.55
+   Compiling base64 v0.21.7
+   Compiling foldhash v0.2.0
+   Compiling tauri-utils v2.10.2
+   Compiling dyn-clone v1.0.20
+   Compiling dom_query v0.28.0
+   Compiling plist v1.10.3
+   Compiling brotli v9.1.1
+   Compiling cargo_metadata v0.19.2
+   Compiling json-patch v4.2.0
+   Compiling infer v0.22.0
+   Compiling serde-untagged v0.1.9
+   Compiling urlpattern v0.6.0
+   Compiling block2 v0.6.2
+   Compiling serde_with v3.24.0
+   Compiling objc2-core-foundation v0.3.2
+   Compiling simd-adler32 v0.3.10
+   Compiling option-ext v0.2.0
+   Compiling tokio-macros v2.7.2
+   Compiling tokio v1.54.1
+   Compiling objc2-foundation v0.3.2
+   Compiling miniz_oxide v0.9.1
+   Compiling rustc_version v0.4.1
+   Compiling tracing-attributes v0.1.31
+   Compiling tracing v0.1.44
+   Compiling embed-resource v3.0.12
+   Compiling dirs-sys v0.5.0
+   Compiling heck v0.5.0
+   Compiling security-framework v3.7.0
+   Compiling dirs v7.0.0
+   Compiling tauri-winres v0.3.7
+   Compiling cargo_toml v1.0.1
+   Compiling objc2-quartz-core v0.3.2
+   Compiling static_vcruntime v3.0.0
+   Compiling tauri-build v2.7.4
+   Compiling objc2-app-kit v0.3.2
+   Compiling futures-macro v0.3.34
+   Compiling time-macros v0.2.32
+   Compiling futures-util v0.3.34
+   Compiling tauri-plugin v2.7.2
+   Compiling miniz_oxide v0.8.9
+   Compiling fdeflate v0.3.7
+   Compiling raw-window-handle v0.6.2
+   Compiling system-configuration-sys v0.6.0
+   Compiling flate2 v1.1.10
+   Compiling tauri v2.12.5
+   Compiling dpi v0.1.2
+   Compiling cookie v0.18.4
+   Compiling core-foundation v0.9.4
+   Compiling foreign-types-macros v0.2.4
+   Compiling foreign-types-shared v0.3.1
+   Compiling hyper v1.12.0
+   Compiling foreign-types v0.5.0
+   Compiling system-configuration v0.7.0
+   Compiling png v0.18.1
+   Compiling wry v0.57.1
+   Compiling digest v0.10.7
+   Compiling objc2-web-kit v0.3.2
+   Compiling tokio-rustls v0.26.6
+   Compiling crossbeam-channel v0.5.17
+   Compiling futures-channel v0.3.34
+   Compiling dispatch2 v0.3.1
+   Compiling core-graphics-types v0.2.0
+   Compiling tauri-runtime v2.12.2
+   Compiling hyper-util v0.1.21
+   Compiling ico v0.6.0
+   Compiling sha2 v0.10.9
+   Compiling core-graphics v0.25.0
+   Compiling icu_locale_fallback v2.4.0
+   Compiling tower v0.5.3
+   Compiling tauri-runtime-wry v2.12.3
+   Compiling muda v0.20.0
+   Compiling tao v0.37.2
+   Compiling icu_collator v2.4.0
+   Compiling tauri-codegen v2.7.4
+   Compiling tauri-plugin-fs v2.7.1
+   Compiling keyboard-types v0.8.3
+   Compiling serialize-to-javascript-impl v0.1.2
+   Compiling tungstenite v0.29.0
+   Compiling serialize-to-javascript v0.1.2
+   Compiling tauri-macros v2.7.4
+   Compiling krnl-core v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-core)
+   Compiling rustix v1.1.6
+   Compiling window-vibrancy v0.8.1
+   Compiling tokio-util v0.7.20
+   Compiling rustls-native-certs v0.8.5
+   Compiling keyring v3.6.3
+   Compiling serde_repr v0.1.21
+   Compiling embed_plist v1.2.2
+   Compiling serde_urlencoded v0.7.1
+   Compiling rusqlite v0.40.2
+   Compiling krnl-keys v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-keys)
+   Compiling tower-http v0.6.11
+   Compiling tokio-tungstenite v0.29.0
+   Compiling axum-core v0.5.6
+   Compiling tauri-plugin-updater v2.14.1
+   Compiling tauri-plugin-dialog v2.8.4
+   Compiling async-trait v0.1.92
+   Compiling rfd v0.17.2
+   Compiling axum v0.8.9
+   Compiling yrs v0.26.0
+   Compiling krnl-store v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-store)
+   Compiling nix v0.31.3
+   Compiling xattr v1.7.0
+   Compiling hyper-rustls v0.27.10
+   Compiling objc2-osa-kit v0.3.2
+   Compiling rustls-platform-verifier v0.7.1
+   Compiling zip v9.4.0
+   Compiling tracing-subscriber v0.3.23
+   Compiling tar v0.4.46
+   Compiling reqwest v0.13.5
+   Compiling osakit v0.3.1
+   Compiling krnl-docs v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-docs)
+   Compiling krnl-mcp v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-mcp)
+   Compiling tempfile v3.27.0
+   Compiling krnl-desktop v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-desktop)
+   Compiling krnl-api v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-api)
+   Compiling krnl-import v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-import)
+   Compiling objc2-local-authentication v0.3.2
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3m 57s
+     Running unittests src/main.rs (target/debug/deps/krnl_desktop-9e193d89d12417bf)
+
+running 17 tests
+test core_socket::tests::the_socket_sits_beside_the_database_unless_that_path_is_too_long ... ok
+test local_runner::tests::a_build_without_krnld_says_so ... ok
+test core_socket::tests::only_this_account_can_reach_the_socket_and_the_last_launchs_is_replaced ... FAILED
+test core_socket::tests::anything_else_in_the_sockets_place_is_refused ... ok
+test local_runner::tests::a_launch_on_another_profile_names_a_service_of_its_own ... ok
+test local_runner::tests::a_new_pairing_reaches_this_core_only_through_its_socket ... ok
+test local_runner::tests::a_socket_path_too_long_for_unix_goes_in_a_short_folder ... ok
+test local_runner::tests::a_pairing_an_older_app_made_is_given_the_socket_and_its_service_installed_again ... ok
+test local_runner::tests::another_workspace_cannot_start_the_krnld_paired_with_the_first ... ok
+test local_runner::tests::a_stale_pairing_left_at_an_old_port_is_removed ... ok
+test local_runner::tests::started_with_the_app_again_only_when_it_ran_with_the_app ... ok
+test local_runner::tests::it_pairs_with_this_core_then_runs_and_stops_krnld ... ok
+test local_runner::tests::starting_krnld_paired_without_the_socket_gives_it_the_socket_first ... ok
+test local_runner::tests::the_pairing_code_goes_to_krnld_on_stdin_never_in_its_command_line ... ok
+test local_runner::tests::when_the_core_moves_port_the_pairing_and_the_service_move_with_it ... ok
+test local_runner::tests::a_krnld_that_keeps_failing_is_shown_with_its_reason_and_left_stopped ... ok
+test local_runner::tests::starting_while_a_slow_stop_finishes_still_leaves_krnld_running ... ok
+
+failures:
+
+---- core_socket::tests::only_this_account_can_reach_the_socket_and_the_last_launchs_is_replaced stdout ----
+
+thread 'core_socket::tests::only_this_account_can_reach_the_socket_and_the_last_launchs_is_replaced' (63521) panicked at crates/krnl-desktop/src/core_socket.rs:174:33:
+called `Result::unwrap()` on an `Err` value: could not listen on /var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/krnl-desktop-20695-core-socket-1797410306900877000/krnld/core.sock
+
+Caused by:
+    path must be shorter than SUN_LEN
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    core_socket::tests::only_this_account_can_reach_the_socket_and_the_last_launchs_is_replaced
+
+test result: FAILED. 16 passed; 1 failed; 0 ignored; 0 measured; 188 filtered out; finished in 13.76s
+
+error: test failed, to rerun pass `-p krnl-desktop --bin krnl-desktop`
+error: 1 target failed:
+    `-p krnl-desktop --bin krnl-desktop`

@@ -1,0 +1,484 @@
+    Updating crates.io index
+   Compiling krnl-core v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-core)
+   Compiling krnl-mcp v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-mcp)
+   Compiling krnl-keys v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-keys)
+   Compiling krnld v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnld)
+   Compiling krnl-docs v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-docs)
+   Compiling krnl-store v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-store)
+   Compiling krnl-api v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-api)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 50s
+     Running unittests src/lib.rs (target/debug/deps/krnld-987f5ce577e0b836)
+
+running 183 tests
+test agents::tests::a_process_under_an_agent_counts_towards_it ... ok
+test agents::tests::a_session_is_a_boundary_even_under_another_agent ... ok
+test agents::tests::a_parent_loop_in_a_racy_scan_still_ends ... ok
+test agents::tests::a_session_says_whether_its_agent_is_krnlds_or_left_over ... ok
+test agents::tests::an_agent_a_person_started_names_its_terminal_or_todays_runner ... ok
+test agents::tests::the_command_line_names_the_agent_and_its_app ... ok
+test client::tests::a_request_after_the_connection_closed_is_refused_not_left_waiting ... ok
+test client::tests::a_frame_the_client_cannot_read_is_skipped_and_reading_goes_on ... ok
+test core_socket::tests::only_a_socket_of_this_accounts_in_a_folder_no_one_else_can_change_passes ... ok
+test core_socket::tests::only_this_computers_own_core_over_http_may_have_a_socket ... ok
+test daemon::tests::a_socket_path_too_long_to_bind_is_refused_with_the_limit ... ok
+test homes::tests::a_device_is_named_as_the_atlas_runner_names_it ... ok
+test daemon::tests::a_socket_folder_that_is_a_link_is_refused ... ok
+test homes::tests::a_home_is_kept_in_a_file_named_after_its_address ... ok
+test homes::tests::a_key_never_crosses_the_network_in_the_clear ... ok
+test install::tests::a_word_is_quoted_for_the_shell_whatever_it_holds ... ok
+test install::tests::the_upload_checks_every_byte_arrived_and_the_binary_runs_before_moving_it_into_place ... ok
+test daemon::tests::a_krnld_in_a_folder_too_long_for_its_socket_is_reached_from_the_folder_alone ... ok
+test install::tests::uname_names_the_platform_as_rust_does ... ok
+test known_hosts::tests::a_file_another_user_could_have_written_is_not_trusted ... ok
+test homes::tests::a_home_that_moved_port_keeps_its_key_and_leaves_nothing_at_the_old_port ... ok
+test known_hosts::tests::a_revoked_keys_file_refuses_the_keys_it_lists_and_a_list_krnld_cannot_read_refuses_all ... ok
+test known_hosts::tests::a_host_is_known_by_name_port_wildcard_or_hash_and_case_does_not_matter ... ok
+test known_hosts::tests::kinds_lists_the_keys_filed_for_the_host ... ok
+test known_hosts::tests::lines_krnld_cannot_read_say_nothing_but_a_file_it_cannot_read_refuses_every_key ... ok
+test known_hosts::tests::another_key_for_the_host_is_a_change_and_a_revoked_key_is_refused_anywhere ... ok
+test output::tests::a_gap_at_the_end_survives_reopening ... ok
+test known_hosts::tests::trusting_a_host_adds_it_only_while_nothing_is_known_of_it_and_never_as_a_pattern ... ok
+test output::tests::a_log_reopened_from_disk_keeps_its_offsets ... ok
+test output::tests::bytes_the_disk_refused_are_a_gap_and_offsets_go_on ... ok
+test output::tests::the_oldest_pieces_go_past_the_cap_and_offsets_stay_put ... ok
+test paths::tests::a_folder_inside_one_others_could_rename_is_refused ... ok
+test paths::tests::a_folder_reached_through_a_link_is_checked_where_the_link_leads ... ok
+test paths::tests::a_link_is_refused_as_a_private_folder ... ok
+test paths::tests::a_long_folder_has_its_socket_where_one_fits ... ok
+test paths::tests::a_long_folder_named_another_way_has_the_same_socket ... ok
+test paths::tests::a_private_folder_is_made_owner_only ... ok
+test paths::tests::a_short_folder_keeps_its_socket_inside ... ok
+test output::tests::offsets_count_every_byte_across_pieces ... ok
+test protocol::tests::an_oversized_length_is_refused_before_reading_it ... ok
+test protocol::tests::a_byte_stream_carries_frames_and_ends_cleanly ... ok
+test protocol::tests::every_frame_kind_round_trips ... ok
+test protocol::tests::requests_parse_as_the_spec_writes_them ... ok
+test protocol::tests::unknown_and_short_frames_are_refused ... ok
+test public_tunnel::tests::named_connector_has_one_unix_origin_and_a_denying_fallback ... ok
+test public_tunnel::tests::start_checks_private_files_and_cleans_up_the_fake_connector_config ... ok
+test runner::api::tests::a_success_cut_off_or_not_json_is_no_answer_and_worth_asking_again ... ok
+test runner::api::tests::only_a_server_error_too_many_requests_or_no_answer_is_worth_asking_again ... ok
+test runner::api::tests::the_apps_core_is_reached_only_through_its_socket_never_whatever_holds_its_port ... ok
+test runner::boxes::tests::a_quiet_commands_future_does_not_carry_its_read_buffer ... ok
+test runner::boxes::tests::a_system_command_is_found_only_in_an_absolute_folder ... ok
+test runner::boxes::tests::quietly_keeps_the_status_trims_output_times_out_and_catches_a_missing_program ... ok
+test install::tests::the_upload_replaces_a_krnld_and_nothing_else ... ok
+test runner::config::tests::a_command_is_found_by_its_path_or_on_path ... ok
+test runner::config::tests::a_config_that_is_missing_unreadable_or_not_json_is_refused ... ok
+test runner::config::tests::a_hub_over_plain_http_is_only_this_computer ... ok
+test runner::config::tests::a_tilde_is_the_home_folder ... ok
+test runner::config::tests::a_usable_config_loads_with_its_defaults ... ok
+test runner::config::tests::every_reason_a_config_is_not_usable_is_given_at_once ... ok
+test runner::config::tests::only_the_apps_own_core_has_a_socket_and_a_runs_tools_go_through_it ... ok
+test runner::config::tests::paths_are_joined_and_resolved_as_node_does ... ok
+test runner::config::tests::project_folders_are_read_again_from_the_config ... ok
+test runner::config::tests::the_template_names_this_machine_and_is_a_config_in_the_ts_order ... ok
+test runner::config::tests::the_whole_home_folder_counts_as_no_projects_folder ... ok
+test runner::cwd::tests::a_resumed_runs_folder_is_kept_while_it_goes_and_a_prompt_file_goes_at_the_first_sweep ... ok
+test runner::cwd::tests::a_run_id_that_could_share_a_folder_is_not_safe ... ok
+test runner::cwd::tests::cwd_refusals_keep_the_typescript_wording_and_order ... ok
+test runner::cwd::tests::edit_folders_use_cwd_then_project_then_default_and_reread_config ... ok
+test runner::cwd::tests::resumed_folders_allow_scratch_children_and_only_edit_projects ... ok
+test runner::cwd::tests::roots_expand_the_supplied_home_and_resolve_links_in_order ... ok
+test runner::cwd::tests::runs_beside_the_config_that_is_a_link_is_refused ... ok
+test runner::cwd::tests::runs_in_a_folder_others_can_write_is_refused ... ok
+test runner::cwd::tests::scratch_names_replace_each_javascript_code_unit_and_folders_are_private_and_touched ... ok
+test runner::cwd::tests::scratch_sweeping_keeps_replacements_and_entries_without_an_identity ... ok
+test runner::cwd::tests::scratch_sweeping_never_removes_an_entry_it_did_not_make ... ok
+test runner::cwd::tests::scratch_sweeping_removes_old_entries_it_made_and_keeps_busy_recent_and_link_targets ... ok
+test runner::cwd::tests::the_list_is_kept_apart_for_each_config_and_never_in_a_folder_others_can_change ... ok
+test runner::cwd::tests::unix_containment_is_case_sensitive_and_checks_the_separator ... ok
+test runner::exec::tests::reads_the_exec_result_after_the_helper_has_closed ... ok
+test runner::exec::tests::waits_for_exec_result_after_the_helper_connects ... ok
+test runner::js::tests::an_object_keeps_its_keys_in_javascripts_order ... ok
+test runner::js::tests::number_reads_a_value_as_javascript_does ... ok
+test runner::js::tests::slice_end_counts_utf16_units_and_replaces_a_half_astral_character ... ok
+test runner::launch::tests::a_run_on_the_apps_own_core_never_gets_the_device_key ... ok
+test runner::launch::tests::a_terminals_line_ends_are_put_back_before_the_ring_is_cut_even_across_reads ... ok
+test runner::launch::tests::the_end_of_run_future_stays_below_sixteen_kibibytes ... ok
+test runner::live::tests::a_dropped_channel_rejoins_on_the_same_socket ... ok
+test runner::live::tests::a_home_with_a_socket_takes_only_its_own_live_updates ... ok
+test runner::live::tests::a_join_acknowledgement_coalesces_with_an_in_flight_read ... ok
+test runner::live::tests::a_key_is_encoded_as_encode_uri_component_encodes_it ... ok
+test runner::live::tests::a_pass_goes_in_the_clear_only_where_the_key_already_does ... ok
+test runner::live::tests::a_second_watch_catches_up_on_a_topic_that_is_already_joined ... ok
+test runner::live::tests::a_watch_hears_a_change_only_to_a_table_it_read_on_a_topic_it_read ... ok
+test runner::live::tests::refused_joins_back_off_and_only_the_pending_acknowledgement_counts ... ok
+test runner::mcp::tests::a_call_goes_to_the_agent_api_as_the_run ... ok
+test runner::mcp::tests::a_file_larger_than_the_limit_is_refused_before_it_is_read ... ok
+test runner::mcp::tests::a_line_that_is_not_utf8_is_skipped_and_the_next_is_answered ... ok
+test runner::mcp::tests::a_run_lists_its_levels_tools_with_its_agent_as_the_default_caller ... ok
+test runner::mcp::tests::a_run_on_the_apps_core_calls_it_only_through_its_socket ... ok
+test runner::mcp::tests::an_edit_run_places_an_image_on_a_board ... ok
+test runner::mcp::tests::an_edit_run_uploads_a_file_to_a_row_in_chunks ... ok
+test runner::mcp::tests::it_answers_the_protocol_as_the_kits_server_does ... ok
+test runner::mcp::tests::it_serves_only_a_run_and_speaks_with_the_runs_own_token ... ok
+test runner::mcp::tests::links_from_the_home_resolve_against_its_address ... ok
+test runner::mcp::tests::nothing_is_uploaded_from_a_folder_that_holds_a_key_nor_a_link_or_a_pipe ... ok
+test runner::plan::tests::a_prompt_that_looks_like_an_option_stays_the_prompt ... ok
+test runner::plan::tests::agent_is_json_escaped_everywhere_and_only_the_first_prompt_argument_changes ... ok
+test runner::plan::tests::agent_replacement_happens_before_finding_the_prompt ... ok
+test runner::plan::tests::an_agent_name_never_chooses_the_program ... ok
+test runner::plan::tests::an_agent_name_that_looks_like_an_option_stays_the_name ... ok
+test runner::plan::tests::cmd_safe_matches_exactly_the_ascii_character_class ... ok
+test runner::plan::tests::missing_commands_use_the_typescript_error ... ok
+test runner::plan::tests::tail_cuts_after_cleaning_at_three_thousand_utf16_units ... ok
+test runner::plan::tests::tail_never_carries_the_runs_token_or_the_device_key ... ok
+test runner::plan::tests::tail_normalises_returns_removes_nuls_and_uses_js_trim_end ... ok
+test runner::plan::tests::tail_removes_both_osc_terminators_csi_and_short_escapes ... ok
+test runner::plan::tests::without_a_placeholder_even_an_unsafe_prompt_goes_to_stdin ... ok
+test runner::resume::tests::chat_resumes_only_scratch_children_and_an_explicit_cwd_still_constrains_it ... ok
+test runner::resume::tests::codex_days_keep_local_and_utc_endpoints_once_in_insertion_order ... ok
+test runner::resume::tests::codex_files_walk_exactly_three_levels_or_only_the_requested_days ... ok
+test runner::resume::tests::codex_names_match_the_uuid_suffix_and_exact_time_prefix_independently ... ok
+test runner::resume::tests::codex_resume_rewrites_exec_sandbox_and_only_exact_prompt_elements ... ok
+test runner::resume::tests::codex_session_cannot_use_a_file_born_before_since_even_if_mtime_and_name_are_new ... ok
+test runner::resume::tests::codex_session_checks_every_copy_for_old_missing_or_unknown_times ... ok
+test runner::resume::tests::codex_session_rejects_bad_metadata_and_text_beyond_the_head_limit ... ok
+test runner::resume::tests::codex_session_requires_one_whole_prompt_match_and_a_new_matching_file ... ok
+test runner::resume::tests::custom_commands_skip_resume_and_chat_refusals_happen_before_resolving_cwd ... ok
+test runner::resume::tests::falsy_resume_values_start_a_new_session_without_a_note ... ok
+test runner::resume::tests::fresh_sessions_name_claude_up_front_and_leave_codex_to_be_found_later ... ok
+test runner::resume::tests::has_session_uses_claude_files_but_codex_names_and_ids_are_case_sensitive ... ok
+test runner::resume::tests::head_reads_only_the_requested_bytes_and_replaces_cut_utf8 ... ok
+test runner::resume::tests::home_overrides_are_explicit_and_empty_overrides_fall_back_to_the_temp_home ... ok
+test runner::resume::tests::live_sessions_need_the_transcript_even_if_the_hub_names_a_valid_directory ... ok
+test runner::resume::tests::live_sessions_use_transcript_cwd_and_an_open_pid_overrides_a_bad_directory ... ok
+test runner::resume::tests::local_dates_use_javascripts_choice_in_folds_gaps_and_date_line_changes ... ok
+test runner::resume::tests::session_cwd_scans_claude_lines_but_only_the_first_codex_line ... ok
+test runner::resume::tests::session_for_keeps_the_refusal_order_and_exact_notes ... ok
+test runner::resume::tests::session_for_resumes_both_presets_without_a_fallback_note ... ok
+test runner::resume::tests::session_ids_use_only_the_named_characters_with_both_length_bounds ... ok
+test runner::resume::tests::session_open_uses_only_matching_pid_notes_in_the_temp_home ... ok
+test runner::tests::a_delay_from_the_environment_is_read_as_node_reads_it ... ok
+test runner::tests::a_runner_id_and_a_nonce_are_random_version_4_uuids ... ok
+test runner::tests::health_never_writes_through_a_link_beside_the_config ... ok
+test runner::tools::tests::a_run_never_has_history_or_deletes_for_good_and_a_chat_run_reads_no_files ... ok
+test runner::tools::tests::the_presets_are_atlas_tools_command_lines ... ok
+test screen::tests::a_screen_full_of_combining_marks_still_fits_one_frame ... ok
+test screen::tests::a_snapshot_carries_the_scrollback_in_order ... ok
+test public_tunnel::tests::exited_connector_is_restarted_and_killed_on_shutdown ... ok
+test screen::tests::a_snapshot_of_the_alternate_screen_stays_on_it ... ok
+test screen::tests::a_snapshot_redraws_the_same_screen ... ok
+test screen::tests::an_alternate_screen_full_of_combining_marks_still_fits_one_frame ... ok
+test service::tests::a_launchd_definition_changes_when_path_membership_or_the_program_changes ... ok
+test service::tests::a_launchd_job_said_to_run_with_no_readable_pid_is_an_error ... ok
+test service::tests::a_new_definition_is_written_beside_the_old_one_and_never_through_a_link ... ok
+test service::tests::a_path_a_definition_cannot_hold_is_refused ... ok
+test service::tests::a_runner_service_can_be_kept_to_one_home ... ok
+test service::tests::a_service_serves_the_folders_chosen_when_it_was_installed ... ok
+test service::tests::launchd_gives_the_pid_of_a_running_job_from_its_own_fields ... ok
+test service::tests::only_krnlds_own_names_can_be_given ... ok
+test service::tests::the_launchd_agent_runs_it_at_login_and_keeps_it_running ... ok
+test service::tests::the_terminal_path_comes_first_and_keeps_everything_this_process_had_once_each ... ok
+test service::tests::the_unit_runs_this_krnld_with_the_terminals_path_and_always_restarts_it ... ok
+test service::tests::what_a_definition_runs_is_read_back_as_it_was_written ... ok
+test session::tests::a_failed_spawn_left_on_disk_is_invisible_to_reload ... ok
+test screen::tests::a_snapshot_of_a_wide_coloured_scrollback_fits_one_frame_and_keeps_the_newest_rows ... ok
+test session::tests::a_resize_does_not_wait_for_the_save ... ok
+test session::tests::a_session_folder_that_does_not_load_goes_once_it_is_old ... ok
+test ssh::tests::a_jump_host_becomes_ssh_dash_w_and_a_proxy_command_has_its_tokens_filled_once ... ok
+test ssh::tests::a_name_that_could_be_an_option_or_a_command_is_refused_before_ssh_runs ... ok
+test ssh::tests::a_value_that_could_change_a_proxy_command_is_refused ... ok
+test ssh::tests::known_hosts_settings_krnld_cannot_follow_exactly_are_refused ... ok
+test ssh::tests::ssh_g_says_where_the_machine_is_and_how_to_trust_and_sign_in ... ok
+test ssh::tests::the_kinds_of_key_known_for_a_host_are_asked_for_first ... ok
+test update::tests::a_pax_header_changes_nothing_that_is_taken ... ok
+test update::tests::a_public_source_leads_only_to_public_https_addresses ... ok
+test update::tests::a_public_source_never_reaches_an_address_on_this_machine ... ok
+test update::tests::an_archive_gives_its_one_krnld_and_nothing_else ... ok
+test update::tests::an_archive_that_unpacks_past_its_bound_is_refused_unread ... ok
+test update::tests::krnld_updates_itself_only_in_a_folder_no_other_account_can_change ... ok
+test update::tests::only_a_version_above_the_running_one_is_taken ... ok
+test update::tests::the_release_key_is_a_minisign_key_and_the_desktop_apps ... ok
+test session::tests::a_wait_thread_failure_leaves_the_command_unstarted_for_retry ... ok
+test runner::boxes::tests::quietly_kills_a_program_that_ignores_sigterm_and_stops_reading_once_its_program_is_gone ... ok
+
+test result: ok. 183 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.47s
+
+     Running unittests src/main.rs (target/debug/deps/krnld-fffda5a73345b255)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/agents.rs (target/debug/deps/agents-6dcad1f4abbe1ed4)
+
+running 3 tests
+test fake_claude_process ... ignored, started as the fake Claude process by the agent-list tests
+test an_agent_in_a_session_is_krnlds_and_a_leftover_once_the_session_ends ... ok
+test a_viewer_watching_the_list_hears_when_an_agent_starts ... ok
+
+test result: ok. 2 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 3.08s
+
+     Running tests/launch.rs (target/debug/deps/launch-4334cb7fe5eb1d92)
+
+running 38 tests
+test a_child_that_ignores_interrupt_and_terminate_is_killed_after_the_grace_period ... ok
+test a_cancelled_heartbeat_stops_the_run_after_its_output_was_sent ... ok
+test a_fresh_codex_session_is_found_and_kept_for_the_next_run ... ok
+test a_held_run_cannot_signal_its_group_after_the_leader_was_reaped ... ok
+test a_held_run_stays_held_while_a_job_in_another_process_group_of_its_terminal_runs ... ok
+test a_long_stdin_prompt_arrives_whole_in_a_private_file_that_is_removed ... ok
+test a_failed_resume_ends_after_one_command ... ok
+test a_lost_final_report_is_retried_without_starting_the_child_twice ... ok
+test a_lost_launch_authorisation_starts_no_terminal_or_command ... ok
+test a_named_agent_with_no_claim_level_uses_the_device_preset_in_its_own_chat_folder ... ok
+test a_prompt_file_left_by_a_krnld_that_stopped_does_not_stop_the_run_starting ... ok
+test a_run_that_has_exited_does_not_time_out_while_a_leftover_holds_its_terminal ... ok
+[2m2026-12-16T08:58:19.665458Z[0m [32m INFO[0m [2mkrnld::unix[0m[2m:[0m the runner claims runs for http://127.0.0.1:49260 as agent@dev
+[2m2026-12-16T08:58:19.672254Z[0m [32m INFO[0m [2mkrnld::daemon[0m[2m:[0m krnld is listening [3msocket[0m[2m=[0m./a.sock [3mmachine[0m[2m=[0mm_01a27e12ee6a7728ad3fc28031fd0a10
+[2m2026-12-16T08:58:19.682503Z[0m [32m INFO[0m [2mkrnld::runner::live[0m[2m:[0m this KRNL OS server has no live updates; polling instead
+[2m2026-12-16T08:58:19.721600Z[0m [32m INFO[0m [2mkrnld::unix[0m[2m:[0m the runner claims runs for http://127.0.0.1:49260 as agent@dev
+[2m2026-12-16T08:58:19.723757Z[0m [32m INFO[0m [2mkrnld::daemon[0m[2m:[0m krnld is listening [3msocket[0m[2m=[0m./b.sock [3mmachine[0m[2m=[0mm_01a27e12eec5778e9fd8bb96c4f403c6
+[2m2026-12-16T08:58:19.725973Z[0m [32m INFO[0m [2mkrnld::runner::launches[0m[2m:[0m run shared-counted-run: runner restarted; its processes could not be accounted for. The run is held.
+[2m2026-12-16T08:58:19.728516Z[0m [32m INFO[0m [2mkrnld::runner::live[0m[2m:[0m this KRNL OS server has no live updates; polling instead
+test a_runner_crash_after_redeem_and_before_spawn_recovers_without_starting ... ok
+[2m2026-12-16T08:58:19.822509Z[0m [32m INFO[0m [2mkrnld::unix[0m[2m:[0m the runner claims runs for http://127.0.0.1:49272 as agent@dev
+[2m2026-12-16T08:58:19.823669Z[0m [32m INFO[0m [2mkrnld::daemon[0m[2m:[0m krnld is listening [3msocket[0m[2m=[0m./a.sock [3mmachine[0m[2m=[0mm_01a27e12ef2c739e866813cc8ecc4022
+[2m2026-12-16T08:58:19.826778Z[0m [32m INFO[0m [2mkrnld::runner::live[0m[2m:[0m this KRNL OS server has no live updates; polling instead
+[2m2026-12-16T08:58:19.872129Z[0m [32m INFO[0m [2mkrnld::unix[0m[2m:[0m the runner claims runs for http://127.0.0.1:49272 as agent@dev
+[2m2026-12-16T08:58:19.880809Z[0m [32m INFO[0m [2mkrnld::daemon[0m[2m:[0m krnld is listening [3msocket[0m[2m=[0m./b.sock [3mmachine[0m[2m=[0mm_01a27e12ef57757d95094cb7c66dc799
+[2m2026-12-16T08:58:19.882648Z[0m [32m INFO[0m [2mkrnld::runner::launches[0m[2m:[0m run shared-counted-run: runner restarted; its processes could not be accounted for. The run is held.
+[2m2026-12-16T08:58:19.886053Z[0m [32m INFO[0m [2mkrnld::runner::live[0m[2m:[0m this KRNL OS server has no live updates; polling instead
+test a_runner_crash_after_spawn_and_before_reporting_holds_the_only_started_command ... ok
+test a_settled_cancellation_drops_the_launch_record_without_spawning ... ok
+test a_run_killed_by_a_signal_reports_its_node_signal_name ... ok
+test a_shared_run_with_a_live_terminal_job_keeps_its_hold_and_reports_why ... ok
+test a_supported_systemd_scope_contains_the_run_and_ends_empty ... ok
+test a_stopped_launcher_starts_no_command ... ok
+test a_verified_pre_spawn_failure_can_release_a_foreign_shared_hold ... ok
+test a_token_removes_an_inherited_device_key_and_a_legacy_claim_gets_the_config_key ... ok
+test an_argument_prompt_gets_dev_null_as_its_standard_input ... ok
+test an_authorized_run_cancelled_during_startup_spawns_no_command ... ok
+test an_enrolled_runner_reports_a_replayed_redemption_as_held_without_starting ... ok
+test an_uncontained_terminal_with_a_separate_job_group_stays_held_on_macos ... ok
+test a_timeout_reports_the_configured_minutes ... ok
+test an_executable_with_a_missing_interpreter_is_never_registered_as_started ... ok
+test an_unheld_run_leaves_its_background_process_running_and_a_late_cancel_leaves_it ... ok
+test an_unscoped_owner_target_survives_a_terminal_interrupt ... ok
+test cancellation_keeps_the_tail_and_the_first_stop_reason ... ok
+test manually_ending_a_run_reports_it_as_cancelled ... ok
+test soak_keeps_the_ring_before_cleaning_the_final_tail ... ok
+test invalid_folders_are_refused_at_the_same_stage_with_the_typescript_words ... ok
+test the_exec_helper_ignores_a_relative_path_entry ... ok
+test the_ring_keeps_as_much_output_as_a_pipe_would_though_the_terminal_ends_lines_with_two ... ok
+test successful_and_failed_exit_codes_keep_output_and_session_metadata ... ok
+test the_tail_is_reported_when_the_disk_keeps_none_of_the_output ... ok
+test two_native_runners_race_a_shared_claim_and_start_one_counted_command ... ok
+
+test result: ok. 38 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 27.79s
+
+     Running tests/live.rs (target/debug/deps/live-ba0430dd9102dc95)
+
+running 1 test
+test a_queued_run_wakes_the_runner_over_the_websocket_and_again_after_the_core_restarts ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.03s
+
+     Running tests/mcp.rs (target/debug/deps/mcp-49412a0690cb38e2)
+
+running 2 tests
+test krnld_mcp_refuses_to_start_outside_a_run ... ok
+test krnld_mcp_serves_a_runs_tools_over_stdio ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/pair.rs (target/debug/deps/pair-c38c11e95cb933d9)
+
+running 8 tests
+test a_code_given_as_a_dash_is_read_from_stdin ... ok
+[2m2026-12-16T08:58:36.646123Z[0m [32m INFO[0m [2mkrnld::unix[0m[2m:[0m the runner claims runs for http://127.0.0.1:49404 as agent@lab
+[2m2026-12-16T08:58:36.647196Z[0m [32m INFO[0m [2mkrnld::daemon[0m[2m:[0m krnld is listening [3msocket[0m[2m=[0m/private/var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/krnld-pr-3033ee286801/krnld/krnld.sock [3mmachine[0m[2m=[0mm_01a27e1330e07119bf6c1f303bce8152
+[2m2026-12-16T08:58:36.659201Z[0m [32m INFO[0m [2mkrnld::runner::cycle[0m[2m:[0m live: waiting for runs over a subscription (no polling)
+[2m2026-12-16T08:58:36.735093Z[0m [32m INFO[0m [2mkrnld::unix[0m[2m:[0m the runner claims runs for http://127.0.0.1:49408 as agent@lab
+[2m2026-12-16T08:58:36.736362Z[0m [32m INFO[0m [2mkrnld::daemon[0m[2m:[0m krnld is listening [3msocket[0m[2m=[0m/private/var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/krnld-pr-6815dce0abb2/krnld/krnld.sock [3mmachine[0m[2m=[0mm_01a27e13313c714da0051d0170a35a76
+[2m2026-12-16T08:58:36.741873Z[0m [32m INFO[0m [2mkrnld::runner::cycle[0m[2m:[0m live: waiting for runs over a subscription (no polling)
+[2m2026-12-16T08:58:36.775844Z[0m [32m INFO[0m [2mkrnld::unix[0m[2m:[0m the runner claims runs for http://127.0.0.1:49413 as agent@lab
+[2m2026-12-16T08:58:36.777181Z[0m [32m INFO[0m [2mkrnld::daemon[0m[2m:[0m krnld is listening [3msocket[0m[2m=[0m/private/var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/krnld-pr-303447cab020/krnld/krnld.sock [3mmachine[0m[2m=[0mm_01a27e13315f774bb3fa9c6a87f108ba
+[2m2026-12-16T08:58:36.782397Z[0m [32m INFO[0m [2mkrnld::runner::cycle[0m[2m:[0m live: waiting for runs over a subscription (no polling)
+[2m2026-12-16T08:58:36.789470Z[0m [32m INFO[0m [2mkrnld::runner::launch[0m[2m:[0m ▸ agent@lab started run ks7038ky2crmcx71gs6mmyt4q0t5g4rt in /private/var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/krnld-pr-3033ee286801/krnld/state/homes/runs/ks7038ky2crmcx71gs6mmyt4q0t5g4rt
+[2m2026-12-16T08:58:36.789879Z[0m [32m INFO[0m [2mkrnld::runner::launch[0m[2m:[0m ■ agent@lab run ks7038ky2crmcx71gs6mmyt4q0t5g4rt: done (exit 0) after 0s
+[2m2026-12-16T08:58:36.895205Z[0m [32m INFO[0m [2mkrnld::runner::launch[0m[2m:[0m ▸ agent@lab started run ks7038ky2crtpwp6kx3sgd61adrhf2bw in /private/var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/krnld-pr-6815dce0abb2/krnld/state/homes/runs/ks7038ky2crtpwp6kx3sgd61adrhf2bw
+[2m2026-12-16T08:58:36.895848Z[0m [32m INFO[0m [2mkrnld::runner::launch[0m[2m:[0m ■ agent@lab run ks7038ky2crtpwp6kx3sgd61adrhf2bw: done (exit 0) after 0s
+[2m2026-12-16T08:58:36.933122Z[0m [32m INFO[0m [2mkrnld::runner::launch[0m[2m:[0m ▸ agent@lab started run ks7038ky2crwwwxcpb1b68bfr2zx6m5j in /private/var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/krnld-pr-303447cab020/krnld/state/homes/runs/ks7038ky2crwwwxcpb1b68bfr2zx6m5j
+[2m2026-12-16T08:58:36.933615Z[0m [32m INFO[0m [2mkrnld::runner::launch[0m[2m:[0m ■ agent@lab run ks7038ky2crwwwxcpb1b68bfr2zx6m5j: done (exit 0) after 0s
+[2m2026-12-16T08:58:37.052131Z[0m [32m INFO[0m [2mkrnld::runner[0m[2m:[0m stopping 0 run(s)
+[2m2026-12-16T08:58:37.064158Z[0m [32m INFO[0m [2mkrnld::unix[0m[2m:[0m the runner claims runs for http://127.0.0.1:49408 as agent@lab
+[2m2026-12-16T08:58:37.067050Z[0m [32m INFO[0m [2mkrnld::daemon[0m[2m:[0m krnld is listening [3msocket[0m[2m=[0m/private/var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/krnld-pr-6815dce0abb2/krnld/krnld.sock [3mmachine[0m[2m=[0mm_01a27e13313c714da0051d0170a35a76
+[2m2026-12-16T08:58:37.068130Z[0m [32m INFO[0m [2mkrnld::runner::cycle[0m[2m:[0m hub unreachable (error sending request for url (http://127.0.0.1:49408/api/agent): client error (Connect): Connection refused (os error 61)); retrying in 5s
+[2m2026-12-16T08:58:37.090007Z[0m [32m INFO[0m [2mkrnld::runner[0m[2m:[0m stopping 0 run(s)
+test a_core_that_moved_port_keeps_its_pairing_and_the_old_port_gets_nothing ... ok
+test a_pairing_code_does_not_follow_a_redirect ... ok
+test a_pairing_that_cannot_work_says_why_and_keeps_nothing ... ok
+[2m2026-12-16T08:58:37.248800Z[0m [32m INFO[0m [2mkrnld::unix[0m[2m:[0m the runner claims runs for http://127.0.0.1:49426 as agent@lab
+[2m2026-12-16T08:58:37.249796Z[0m [32m INFO[0m [2mkrnld::unix[0m[2m:[0m the runner claims runs for http://127.0.0.1:49428 as agent@lab
+[2m2026-12-16T08:58:37.250969Z[0m [32m INFO[0m [2mkrnld::daemon[0m[2m:[0m krnld is listening [3msocket[0m[2m=[0m/private/var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/krnld-pr-70c7f8700026/krnld/krnld.sock [3mmachine[0m[2m=[0mm_01a27e13333d75a3b7c326c0700aa8f3
+[2m2026-12-16T08:58:37.256186Z[0m [32m INFO[0m [2mkrnld::runner::cycle[0m[2m:[0m live: waiting for runs over a subscription (no polling)
+[2m2026-12-16T08:58:37.256355Z[0m [32m INFO[0m [2mkrnld::runner::cycle[0m[2m:[0m live: waiting for runs over a subscription (no polling)
+[2m2026-12-16T08:58:37.400254Z[0m [32m INFO[0m [2mkrnld::runner::launch[0m[2m:[0m ▸ agent@lab started run ks7038ky2cst6wc1ja1s36r5mbwp0c9g in /private/var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/krnld-pr-70c7f8700026/krnld/state/homes/runs/ks7038ky2cst6wc1ja1s36r5mbwp0c9g
+[2m2026-12-16T08:58:37.400595Z[0m [32m INFO[0m [2mkrnld::runner::launch[0m[2m:[0m ■ agent@lab run ks7038ky2cst6wc1ja1s36r5mbwp0c9g: done (exit 0) after 0s
+[2m2026-12-16T08:58:37.606791Z[0m [32m INFO[0m [2mkrnld::runner::launch[0m[2m:[0m ▸ agent@lab started run ks7038ky2ct7gx47mk12zkzz7xa9mqv8 in /private/var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/krnld-pr-70c7f8700026/krnld/state/homes/runs/ks7038ky2ct7gx47mk12zkzz7xa9mqv8
+[2m2026-12-16T08:58:37.607090Z[0m [32m INFO[0m [2mkrnld::runner::launch[0m[2m:[0m ■ agent@lab run ks7038ky2ct7gx47mk12zkzz7xa9mqv8: done (exit 0) after 0s
+[2m2026-12-16T08:58:37.997468Z[0m [32m INFO[0m [2mkrnld::runner::cycle[0m[2m:[0m hub unreachable (Too many calls; try again in 14s); retrying in 5s
+[2m2026-12-16T08:58:38.067996Z[0m [32m INFO[0m [2mkrnld::runner::launch[0m[2m:[0m ▸ agent@lab started run ks7038ky2cs3mx8sp38preqzhtqn7nvp in /private/var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/krnld-pr-3033ee286801/krnld/state/homes/runs/ks7038ky2cs3mx8sp38preqzhtqn7nvp
+[2m2026-12-16T08:58:38.068812Z[0m [32m INFO[0m [2mkrnld::runner::launch[0m[2m:[0m ■ agent@lab run ks7038ky2cs3mx8sp38preqzhtqn7nvp: done (exit 0) after 0s
+[2m2026-12-16T08:58:38.093803Z[0m [32m INFO[0m [2mkrnld::runner[0m[2m:[0m stopping 0 run(s)
+test a_pairing_an_older_app_made_is_pinned_to_the_cores_socket ... ok
+test pairing_again_keeps_the_folders_and_finds_a_signed_in_claude ... ok
+[2m2026-12-16T08:58:38.227883Z[0m [32m INFO[0m [2mkrnld::runner[0m[2m:[0m stopping 0 run(s)
+test a_home_paired_through_the_cores_socket_never_reaches_whatever_holds_its_port ... ok
+[2m2026-12-16T08:58:38.293889Z[0m [32m INFO[0m [2mkrnld::runner[0m[2m:[0m stopping 0 run(s)
+[2m2026-12-16T08:58:38.295673Z[0m [32m INFO[0m [2mkrnld::runner[0m[2m:[0m stopping 0 run(s)
+test one_krnld_pairs_with_two_homes_and_runs_agents_for_both ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.55s
+
+     Running tests/runner.rs (target/debug/deps/runner-f0fa4a218c53ab74)
+
+running 22 tests
+test a_claim_never_removes_a_config_named_claims_json ... ok
+test a_config_other_accounts_can_read_is_refused ... ok
+test a_claim_whose_answer_is_lost_is_asked_again_with_the_same_nonce ... ok
+test a_cancellation_during_launch_reaches_the_entry_as_soon_as_it_is_registered ... ok
+test a_cycle_claims_only_its_own_agents_runs_and_no_more_than_it_may_run ... ok
+test a_launch_record_left_by_a_reused_runner_pid_is_reported ... ok
+test a_one_shot_runner_recovers_only_one_batch_of_saved_launch_records ... ok
+test a_refused_claim_is_not_asked_again ... ok
+test a_rejected_key_stops_the_loop ... ok
+test a_run_that_cannot_start_is_reported_failed_and_let_go_of ... ok
+test a_failed_saved_report_does_not_block_polling_or_update_presses ... ok
+test an_update_press_goes_to_krnlds_updates_once_and_new_runs_wait_while_it_holds_them ... ok
+test health_says_starting_then_idle_or_the_error_honestly ... ok
+test a_temporary_recovery_failure_is_retried_without_stopping_polls ... ok
+test no_run_is_claimed_while_krnld_is_being_replaced ... ok
+test launch_recovery_retries_during_poll_backoff ... ok
+test a_last_report_the_hub_never_answered_is_sent_when_the_runner_next_starts ... ok
+test recovery_keeps_a_saved_pty_hold_when_only_the_leading_group_is_gone ... ok
+test saved_report_replay_retries_during_poll_backoff ... ok
+test shutdown_stops_every_run_and_waits_for_them_to_end ... ok
+test once_waits_for_a_run_it_is_still_starting ... ok
+test once_and_the_hold_on_krnld_last_until_a_refused_runs_report_has_gone ... ok
+
+test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.66s
+
+     Running tests/serve_runner.rs (target/debug/deps/serve_runner-9223d38d3fedb3e1)
+
+running 6 tests
+test real_agent_in_a_terminal ... ignored, runs a real Claude Code or Codex CLI, signed in as the person running it
+[2m2026-12-16T08:58:41.852639Z[0m [32m INFO[0m [2mkrnld::unix[0m[2m:[0m the runner claims runs for http://127.0.0.1:49531 as fake@lab
+[2m2026-12-16T08:58:41.857703Z[0m [32m INFO[0m [2mkrnld::daemon[0m[2m:[0m krnld is listening [3msocket[0m[2m=[0m/private/var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/krnld-sr-fb4903c4cffa/krnld/krnld.sock [3mmachine[0m[2m=[0mm_01a27e13452f72ab887ab355caf3f49a
+[2m2026-12-16T08:58:41.858762Z[0m [32m INFO[0m [2mkrnld::daemon[0m[2m:[0m krnld is listening [3msocket[0m[2m=[0m/private/var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/krnld-sr-fb48ddf6a244/krnld/krnld.sock [3mmachine[0m[2m=[0mm_01a27e13453b736bbea13fe2016fba27
+[2m2026-12-16T08:58:41.865284Z[0m [32m INFO[0m [2mkrnld::unix[0m[2m:[0m the runner claims runs for http://127.0.0.1:49530 as fake@lab
+[2m2026-12-16T08:58:41.867684Z[0m [32m INFO[0m [2mkrnld::daemon[0m[2m:[0m krnld is listening [3msocket[0m[2m=[0m/private/var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/krnld-sr-fb4a51b71d8f/krnld/krnld.sock [3mmachine[0m[2m=[0mm_01a27e13454575f497bf0b8f3455acc9
+[2m2026-12-16T08:58:41.871886Z[0m [32m INFO[0m [2mkrnld::runner::cycle[0m[2m:[0m live: waiting for runs over a subscription (no polling)
+[2m2026-12-16T08:58:41.877201Z[0m [32m INFO[0m [2mkrnld::runner::cycle[0m[2m:[0m live: waiting for runs over a subscription (no polling)
+[2m2026-12-16T08:58:42.012956Z[0m [32m INFO[0m [2mkrnld::runner::launch[0m[2m:[0m ▸ fake@lab started run ks7038ky2d2tgwz1qe9m6fx389vygzda in /private/var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/krnld-sr-fb4a51b71d8f/kit/runs/ks7038ky2d2tgwz1qe9m6fx389vygzda
+[2m2026-12-16T08:58:42.012956Z[0m [32m INFO[0m [2mkrnld::runner::launch[0m[2m:[0m ▸ fake@lab started run ks7038ky2d2sax8jj9x25zx6vybqymay in /private/var/folders/h1/3fttc54x7z3g2knkcdc1ckch0000gn/T/krnld-sr-fb4903c4cffa/kit/runs/ks7038ky2d2sax8jj9x25zx6vybqymay
+[2m2026-12-16T08:58:42.013425Z[0m [32m INFO[0m [2mkrnld::runner::launch[0m[2m:[0m ■ fake@lab run ks7038ky2d2sax8jj9x25zx6vybqymay: done (exit 0) after 0s
+[2m2026-12-16T08:58:42.068866Z[0m [32m INFO[0m [2mkrnld::runner::cycle[0m[2m:[0m live connection: That key is not valid
+[2m2026-12-16T08:58:42.069793Z[0m [31mERROR[0m [2mkrnld::unix[0m[2m:[0m the runner for http://127.0.0.1:49530 stopped: the key was rejected; make a new one in Settings → Agents
+[2m2026-12-16T08:58:42.069819Z[0m [32m INFO[0m [2mkrnld::runner[0m[2m:[0m stopping 1 run(s)
+[2m2026-12-16T08:58:42.156341Z[0m [32m INFO[0m [2mkrnld::runner[0m[2m:[0m stopping 0 run(s)
+test serve_with_the_runner_runs_a_started_run_in_a_terminal_and_reports_it ... ok
+test the_runner_needs_a_config_or_a_paired_home ... ok
+[2m2026-12-16T08:58:42.217609Z[0m [32m INFO[0m [2mkrnld::runner::launch[0m[2m:[0m ■ fake@lab run ks7038ky2d2tgwz1qe9m6fx389vygzda: failed after 0s
+[2m2026-12-16T08:58:42.217650Z[0m [32m INFO[0m [2mkrnld::runner::launch[0m[2m:[0m run ks7038ky2d2tgwz1qe9m6fx389vygzda: could not verify that every process stopped. The run is held.
+[2m2026-12-16T08:58:42.221323Z[0m [32m INFO[0m [2mkrnld::runner::launch[0m[2m:[0m could not report run ks7038ky2d2tgwz1qe9m6fx389vygzda: That key is not valid
+test a_key_the_hub_rejects_stops_the_runs_and_keeps_their_reports_but_not_the_terminals ... ok
+test serve_without_the_runner_claims_nothing_even_with_a_config_in_dot_atlas ... ok
+test with_parent_krnld_stops_once_the_program_that_started_it_has_gone ... ok
+
+test result: ok. 5 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 4.29s
+
+     Running tests/service.rs (target/debug/deps/service-2c30cd9b8b80b721)
+
+running 4 tests
+test launchd_service_tests_skip_without_opt_in ... ok
+test a_service_file_krnld_did_not_write_is_left_alone ... ok
+test reinstall_and_binary_update_keep_the_launchd_registration ... ok
+test krnld_runs_as_a_service_that_comes_back_when_killed_and_goes_when_uninstalled ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.79s
+
+     Running tests/ssh.rs (target/debug/deps/ssh-b873d9699084387c)
+
+running 6 tests
+kex_exchange_identification: read: Connection reset by peer
+test a_changed_host_key_is_refused_and_cannot_be_trusted_away ... ok
+test a_key_the_machine_does_not_let_in_is_refused_by_name ... ok
+BSM audit: bsm_audit_session_setup: setaudit_addr failed: Operation not permitted
+BSM audit: bsm_audit_session_setup: setaudit_addr failed: Operation not permitted
+BSM audit: bsm_audit_session_setup: setaudit_addr failed: Operation not permitted
+BSM audit: bsm_audit_session_setup: setaudit_addr failed: Operation not permitted
+BSM audit: bsm_audit_session_setup: setaudit_addr failed: Operation not permitted
+test a_machine_is_reached_over_ssh_once_its_host_key_is_trusted ... ok
+BSM audit: bsm_audit_session_setup: setaudit_addr failed: Operation not permitted
+test a_machine_without_krnld_is_told_apart_from_one_whose_krnld_is_not_running ... ok
+BSM audit: bsm_audit_session_setup: setaudit_addr failed: Operation not permitted
+test the_key_the_config_names_is_offered_before_the_agents_other_keys ... ok
+BSM audit: bsm_audit_session_setup: setaudit_addr failed: Operation not permitted
+BSM audit: bsm_audit_session_setup: setaudit_addr failed: Operation not permitted
+BSM audit: bsm_audit_session_setup: setaudit_addr failed: Operation not permitted
+test krnld_is_installed_over_ssh_and_runs_there_as_a_service ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.19s
+
+     Running tests/terminals.rs (target/debug/deps/terminals-8612e89c8515e6e0)
+
+running 23 tests
+test a_frame_krnld_cannot_read_is_refused_and_the_connection_stays_open ... ok
+test a_command_that_cannot_start_leaves_no_session_behind ... ok
+test a_late_viewer_is_shown_the_screen ... ok
+test a_resize_reaches_the_process_and_every_viewer ... ok
+test a_second_krnld_on_the_same_state_is_refused_and_changes_nothing ... ok
+test a_retiring_krnld_starts_no_session_until_the_viewer_that_asked_hangs_up ... ok
+test a_session_cut_off_by_a_killed_krnld_reads_as_ended_with_its_output ... ok
+test a_spawn_sent_again_with_its_key_starts_nothing_new ... ok
+test a_watcher_cannot_type_resize_or_signal ... ok
+test a_terminal_too_big_to_keep_is_made_the_largest_allowed ... ok
+test an_unknown_session_or_stream_is_not_found ... ok
+test ctrl_c_interrupts_the_foreground_process ... ok
+test a_slow_viewer_is_shown_a_fresh_screen_and_carries_on ... ok
+test hello_must_come_first ... ok
+test input_a_terminal_is_not_reading_is_refused_out_loud ... ok
+test detaching_never_stops_a_session_and_reattaching_resumes_exactly ... ok
+test output_arrives_in_order_from_offset_zero ... ok
+test the_interrupt_signal_does_what_ctrl_c_does ... ok
+test end_stops_a_session_that_ignores_hangups ... ok
+test typed_input_reaches_the_terminal ... ok
+test viewers_see_who_else_is_watching ... ok
+test the_session_list_follows_a_session_to_its_end ... ok
+test nothing_a_leftover_prints_comes_after_exited ... ok
+
+test result: ok. 23 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.16s
+
+     Running tests/update.rs (target/debug/deps/update-813ea367d69e64f9)
+
+running 23 tests
+test a_krnld_is_idle_only_once_its_last_sessions_end_is_saved ... ok
+test a_krnld_replacing_itself_and_a_hold_from_outside_shut_each_other_out ... ok
+test a_failed_pressed_refresh_waits_for_retry_instead_of_installing_a_stale_release ... ok
+test a_krnld_that_cannot_be_written_beside_is_left_as_it_was ... ok
+test a_krnld_takes_a_release_once_no_session_is_running_and_starts_none_meanwhile ... ok
+test a_new_krnld_that_does_not_run_here_as_its_version_changes_nothing ... ok
+test a_newer_release_signed_for_its_version_takes_the_place_of_krnld ... ok
+test a_pending_update_press_is_recovered_across_a_restart ... ok
+test a_press_during_binary_validation_prevents_the_older_install ... ok
+test a_krnld_whose_last_sessions_end_could_not_be_saved_stays_busy_until_it_is ... ok
+test a_release_not_signed_by_the_key_for_its_own_version_is_refused ... ok
+test a_release_that_is_not_newer_is_not_taken ... ok
+test a_failed_update_is_tried_again_three_times_and_then_left_to_the_next_scheduled_check ... ok
+test a_run_still_being_reported_keeps_krnld_from_being_replaced ... ok
+test a_second_press_while_a_release_waits_takes_a_newer_one ... ok
+test after_update_is_pressed_new_runs_wait_until_the_release_is_in ... ok
+test an_update_acknowledgement_retries_without_another_press ... ok
+test a_pressed_retry_checks_again_while_a_scheduled_release_waits_for_idle ... ok
+test becoming_idle_and_receiving_a_second_press_together_applies_the_newer_release ... ok
+test krnld_update_checks_and_takes_only_releases_signed_by_krnls_key ... ok
+test an_update_press_waits_for_a_durable_request_then_retries_without_another_poll ... ok
+test a_scheduled_check_does_not_call_off_a_pressed_update_waiting_to_be_tried_again ... ok
+test with_automatic_updates_off_a_scheduled_check_only_says_a_release_is_out_and_update_takes_it ... ok
+
+test result: ok. 23 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.09s
+

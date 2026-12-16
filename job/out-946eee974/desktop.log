@@ -1,0 +1,34 @@
+   Compiling krnl-core v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-core)
+   Compiling krnl-keys v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-keys)
+   Compiling krnl-mcp v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-mcp)
+   Compiling krnl-desktop v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-desktop)
+   Compiling krnl-store v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-store)
+   Compiling krnl-docs v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-docs)
+   Compiling krnl-import v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-import)
+   Compiling krnl-api v0.1.0 (/Users/runner/work/krnl-os-workbench/krnl-os-workbench/repo/krnl/crates/krnl-api)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 39s
+     Running unittests src/main.rs (target/debug/deps/krnl_desktop-9e193d89d12417bf)
+
+running 19 tests
+test core_socket::tests::the_socket_sits_beside_the_database_unless_that_path_is_too_long ... ok
+test core_socket::tests::only_this_account_can_reach_the_socket_and_the_last_launchs_is_replaced ... ok
+test core_socket::tests::anything_else_in_the_sockets_place_is_refused ... ok
+test local_runner::tests::a_build_without_krnld_says_so ... ok
+test local_runner::tests::a_launch_on_another_profile_names_a_service_of_its_own ... ok
+test local_runner::tests::a_new_pairing_reaches_this_core_only_through_its_socket ... ok
+test local_runner::tests::a_core_that_moved_port_and_has_a_socket_now_installs_the_service_once ... ok
+test local_runner::tests::a_socket_path_too_long_for_unix_goes_in_a_short_folder ... ok
+test local_runner::tests::a_pairing_an_older_app_made_is_given_the_socket_and_its_service_installed_again ... ok
+test local_runner::tests::a_stale_pairing_left_at_an_old_port_is_removed ... ok
+test local_runner::tests::another_workspace_cannot_start_the_krnld_paired_with_the_first ... ok
+test local_runner::tests::it_pairs_with_this_core_then_runs_and_stops_krnld ... ok
+test local_runner::tests::started_with_the_app_again_only_when_it_ran_with_the_app ... ok
+test local_runner::tests::starting_krnld_paired_without_the_socket_gives_it_the_socket_first ... ok
+test local_runner::tests::the_pairing_code_goes_to_krnld_on_stdin_never_in_its_command_line ... ok
+test local_runner::tests::when_the_core_moves_port_the_pairing_and_the_service_move_with_it ... ok
+test local_runner::tests::without_its_socket_the_app_neither_pairs_nor_runs_krnld ... ok
+test local_runner::tests::a_krnld_that_keeps_failing_is_shown_with_its_reason_and_left_stopped ... ok
+test local_runner::tests::starting_while_a_slow_stop_finishes_still_leaves_krnld_running ... ok
+
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 188 filtered out; finished in 14.68s
+
