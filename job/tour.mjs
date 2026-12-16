@@ -1,0 +1,333 @@
+// The docs lane's editor tour: reproduces F10, F11, F13, F40 and F43 and then uses the editor the way a person does.
+// Every step is caught and recorded, so one failure does not hide the rest. Results go to results-<tag>.json.
+import fs from 'node:fs';
+import path from 'node:path';
+
+const OUT = process.env.ATLAS_VERIFY_OUT ?? '.';
+const mod = process.platform === 'darwin' ? 'Meta' : 'Control';
+
+export default async ({ page, url, state, settle, shot, rpc }) => {
+  const phone = (page.viewportSize()?.width ?? 1280) < 768;
+  const dark = process.argv.includes('--dark');
+  const tag = `${phone ? '390' : '1440'}-${dark ? 'dark' : 'light'}`;
+  if (!phone) await page.setViewportSize({ width: 1440, height: 900 });
+  const results = { tag, steps: [] };
+  const save = () => fs.writeFileSync(path.join(OUT, `results-${tag}.json`), JSON.stringify(results, null, 2));
+  const step = async (name, fn) => {
+    try {
+      const value = await fn();
+      results.steps.push({ name, ok: true, value });
+    } catch (e) {
+      results.steps.push({ name, ok: false, error: String(e?.stack ?? e) });
+      await shot(`${tag}-FAIL-${name}`).catch(() => {});
+    }
+    save();
+  };
+  const until = async (check, what, ms = 15_000) => {
+    const end = Date.now() + ms;
+    for (;;) {
+      const value = await check().catch(() => undefined);
+      if (value) return value;
+      if (Date.now() > end) throw new Error(`timed out waiting for ${what}`);
+      await page.waitForTimeout(250);
+    }
+  };
+  const still = async (name) => {
+    await page.evaluate(() => Promise.all(document.getAnimations().map((a) => a.finished.catch(() => undefined))));
+    return shot(`${tag}-${name}`);
+  };
+  const exported = (docId) => rpc('action', 'knowledge:exportPage', { docId });
+  const docIdOf = () => /\/docs\/([^/?#]+)/.exec(page.url())?.[1];
+  const fits = () => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
+  const { workspaceId, projectId } = state.ids;
+  const stamp = Date.now().toString(36);
+
+  /* ---- F10: every way to make a page, and Enter in the title */
+  let brandId;
+  await step('f10-new-page-menu', async () => {
+    await page.goto(url(`/w/${workspaceId}/p/${projectId}/docs`));
+    await settle();
+    await page.getByRole('button', { name: 'New', exact: true }).click();
+    await page.getByRole('menuitem', { name: 'Page', exact: true }).click();
+    await page.waitForURL(/\/docs\/[^/]+/);
+    await settle();
+    await still('f10-new-page');
+    brandId = docIdOf();
+    const fresh = await exported(brandId);
+    await page.keyboard.type(`Brand guidelines ${stamp}`);
+    await page.keyboard.press('Enter');
+    await page.keyboard.type('Use the teal mark on dark grounds.');
+    const after = await until(async () => {
+      const e = await exported(brandId);
+      return e.markdown.includes('teal') && e.doc.title.startsWith('Brand') ? e : undefined;
+    }, 'the typed text to save');
+    await still('f10-after-enter');
+    return { freshMarkdown: fresh.markdown, afterMarkdown: after.markdown, blocks: after.blocks };
+  });
+  await step('f10-new-page-shortcut', async () => {
+    await page.goto(url(`/w/${workspaceId}/docs`));
+    await settle();
+    await page.locator('body').click({ position: { x: 5, y: 300 } }).catch(() => {});
+    await page.keyboard.press('n');
+    await page.waitForURL(/\/docs\/[^/]+/);
+    await settle();
+    return { markdown: (await exported(docIdOf())).markdown };
+  });
+  await step('f10-new-page-command-menu', async () => {
+    await page.goto(url(`/w/${workspaceId}/p/${projectId}/issues`));
+    await settle();
+    await page.keyboard.press(`${mod}+k`);
+    await page.getByRole('option', { name: /New doc/ }).first().click();
+    await page.waitForURL(/\/docs\/[^/]+/);
+    await settle();
+    return { markdown: (await exported(docIdOf())).markdown };
+  });
+
+  /* ---- A page with a link, a wide table and room for an image */
+  let planId;
+  await step('seed-plan', async () => {
+    const link = url(`/w/${workspaceId}/p/${projectId}/docs/${brandId}`);
+    const cell = (text) => ({ type: 'tableCell', content: [{ type: 'text', text, styles: {} }], props: { backgroundColor: 'default', textColor: 'default', textAlignment: 'left', colspan: 1, rowspan: 1 } });
+    const result = await rpc('action', 'knowledge:importDocument', {
+      workspaceId,
+      projectId,
+      title: `Plan ${stamp}`,
+      sourceId: `tour:${stamp}`,
+      sourceHash: stamp,
+      blocks: [
+        { type: 'heading', props: { level: 2 }, content: [{ type: 'text', text: 'Owners', styles: {} }] },
+        { type: 'paragraph', content: [{ type: 'text', text: 'See ', styles: {} }, { type: 'link', href: link, content: [{ type: 'text', text: 'Brand guidelines', styles: {} }] }, { type: 'text', text: ' first.', styles: {} }] },
+        {
+          type: 'table',
+          content: {
+            type: 'tableContent',
+            columnWidths: [null, null, null, null],
+            rows: [
+              { cells: [cell('Task'), cell('Owner'), cell('Notes on the work and what it depends on'), cell('Due')] },
+              { cells: [cell('Venue shortlist'), cell('Alex Tester'), cell('Three venues within walking distance of the station, with step-free access'), cell('20 March')] },
+            ],
+          },
+        },
+        { type: 'paragraph', content: [{ type: 'text', text: 'End of the plan.', styles: {} }] },
+      ],
+    });
+    planId = result.docId;
+    return result;
+  });
+
+  /* ---- F43: the image block's own control, and nothing overlapping the table */
+  await step('f43-image-block', async () => {
+    await page.goto(url(`/w/${workspaceId}/p/${projectId}/docs/${planId}`));
+    await settle();
+    await page.getByText(' first.').first().click();
+    await page.keyboard.press('End');
+    await page.keyboard.press('Enter');
+    await page.keyboard.type('/image');
+    await page.waitForTimeout(400);
+    await page.keyboard.press('Enter');
+    await page.waitForTimeout(600);
+    await still('f43-image-panel');
+    const panel = await page.evaluate(() => {
+      const box = (el) => (el ? (({ top, bottom, left, right }) => ({ top, bottom, left, right }))(el.getBoundingClientRect()) : null);
+      const p = document.querySelector('.bn-panel, .bn-file-panel, [class*="FilePanel"]');
+      const table = document.querySelector('.tableWrapper');
+      const input = p?.querySelector('input[type=file]');
+      return {
+        panel: box(p),
+        table: box(table),
+        nativeInputVisible: !!input && getComputedStyle(input).display !== 'none' && input.getBoundingClientRect().width > 0 && getComputedStyle(input).opacity !== '0',
+        panelText: p?.textContent ?? null,
+      };
+    });
+    const png = await page.evaluate(() => {
+      const c = document.createElement('canvas');
+      c.width = 640;
+      c.height = 240;
+      const g = c.getContext('2d');
+      g.fillStyle = '#2b7a78';
+      g.fillRect(0, 0, 640, 240);
+      g.fillStyle = '#def2f1';
+      g.fillRect(40, 40, 200, 160);
+      return c.toDataURL('image/png').split(',')[1];
+    });
+    const input = page.locator('input[type=file]').last();
+    await input.setInputFiles({ name: 'banner.png', mimeType: 'image/png', buffer: Buffer.from(png, 'base64') });
+    await until(async () => (await exported(planId)).markdown.includes('atlas://file/'), 'the image to save', 30_000);
+    await page.waitForTimeout(800);
+    await still('f43-image-uploaded');
+    return panel;
+  });
+
+  /* ---- F11: the [[ picker's preview */
+  await step('f11-wikilink-preview', async () => {
+    await page.getByText('End of the plan.').first().click();
+    await page.keyboard.press('End');
+    await page.keyboard.type(' [[Brand');
+    const menu = page.locator('#bn-suggestion-menu');
+    await until(async () => (await menu.textContent())?.includes('Brand guidelines'), 'the page in the [[ menu');
+    await still('f11-wikilink-menu');
+    const text = await menu.innerText();
+    await page.keyboard.press('Escape');
+    for (let i = 0; i < 8; i++) await page.keyboard.press('Backspace');
+    return { menu: text };
+  });
+
+  /* ---- F40: the wide table at this width */
+  await step('f40-table', async () => {
+    await page.locator('.tableWrapper').first().scrollIntoViewIfNeeded();
+    await page.waitForTimeout(500);
+    await still('f40-table');
+    return page.evaluate(() => {
+      const t = document.querySelector('.tableWrapper');
+      const s = t && getComputedStyle(t);
+      return {
+        pageFits: document.documentElement.scrollWidth <= innerWidth,
+        wrapper: t && { scrollWidth: t.scrollWidth, clientWidth: t.clientWidth, overflowX: s.overflowX, more: t.dataset.more ?? null, mask: s.maskImage || s.webkitMaskImage, right: t.getBoundingClientRect().right },
+        viewport: innerWidth,
+        arrow: (() => {
+          const block = t?.closest('.bn-block-content');
+          if (!block) return null;
+          const a = getComputedStyle(block, '::after');
+          const b = getComputedStyle(block, '::before');
+          return { after: a.content, afterWidth: a.width, before: b.content, beforeMask: b.maskImage || b.webkitMaskImage };
+        })(),
+      };
+    });
+  });
+
+  await step('f40-table-scrolled', async () => {
+    const t = page.locator('.tableWrapper').first();
+    await t.evaluate((el) => { el.scrollLeft = el.scrollWidth; });
+    await page.waitForTimeout(300);
+    await still('f40-table-scrolled');
+    return t.evaluate((el) => ({ more: el.dataset.more ?? null, after: getComputedStyle(el.closest('.bn-block-content'), '::after').content }));
+  });
+
+  /* ---- F13: Download Markdown, and import it again */
+  await step('f13-export', async () => {
+    await page.keyboard.press('Escape');
+    await page.getByRole('button', { name: 'Page actions' }).last().click();
+    const [download] = await Promise.all([
+      page.waitForEvent('download', { timeout: 30_000 }),
+      page.getByRole('menuitem', { name: 'Download Markdown' }).click(),
+    ]);
+    const file = path.join(OUT, `export-${tag}.md`);
+    await download.saveAs(file);
+    const markdown = fs.readFileSync(file, 'utf8');
+    const before = await exported(planId);
+    const again = await rpc('action', 'knowledge:importDocument', {
+      workspaceId,
+      projectId,
+      title: `Reimported ${stamp}`,
+      sourceId: `reimport:${stamp}`,
+      sourceHash: `${stamp}r`,
+      markdown: markdown.replace(/^# .*\n+/, ''),
+    }).catch((e) => ({ error: String(e) }));
+    const back = again.docId ? await exported(again.docId) : null;
+    return {
+      bytes: markdown.length,
+      head: markdown.slice(0, 1500),
+      hasFence: markdown.includes('atlas-block'),
+      hasPipeTable: /^\|.*\|\s*$/m.test(markdown),
+      hasDataImage: markdown.includes('](data:image/'),
+      absoluteLinks: [...markdown.matchAll(/\]\((https?:\/\/[^)\s]+)/g)].map((m) => m[1]),
+      originalTypes: before.blocks.map((b) => b.type),
+      reimport: again.error ?? { types: back?.blocks.map((b) => b.type), markdown: back?.markdown.slice(0, 1200) },
+    };
+  });
+
+  /* ---- The editor tour: type a whole page the way a person does */
+  await step('tour-type', async () => {
+    const id = await rpc('mutation', 'docs:create', { workspaceId, projectId, title: `Field notes ${stamp}` });
+    await page.goto(url(`/w/${workspaceId}/p/${projectId}/docs/${id}`));
+    await settle();
+    await page.locator('#doc-title').click();
+    await page.keyboard.press('End');
+    await page.keyboard.press('Enter');
+    const k = page.keyboard;
+    await k.type('Opening line of the notes.');
+    await k.press('Enter');
+    await k.type('## Section heading');
+    await k.press('Enter');
+    await k.type('- first bullet');
+    await k.press('Enter');
+    await k.type('second bullet');
+    await k.press('Enter');
+    await k.press('Enter');
+    await k.type('1. numbered one');
+    await k.press('Enter');
+    await k.type('numbered two');
+    await k.press('Enter');
+    await k.press('Enter');
+    await k.type('```');
+    await k.press('Space').catch(() => {});
+    await k.type('const answer = 42;');
+    await k.press('ArrowDown');
+    await k.press('ArrowDown');
+    await still('tour-typed');
+    // A link on a word, with the link shortcut.
+    await k.press('Enter');
+    await k.type('Read the handbook today.');
+    for (let i = 0; i < 6; i++) await k.press('Shift+ArrowLeft');
+    await k.press(`${mod}+k`);
+    await page.waitForTimeout(300);
+    await k.type('https://example.com/handbook');
+    await k.press('Enter');
+    await page.waitForTimeout(300);
+    await k.press('End');
+    await still('tour-link');
+    // A mention and a page link.
+    await k.press('Enter');
+    await k.type('Ask @Veri');
+    await page.waitForTimeout(800);
+    await k.press('Enter');
+    await k.type('about [[Brand');
+    await until(async () => (await page.locator('#bn-suggestion-menu').textContent())?.includes('Brand'), 'the [[ menu');
+    await k.press('Enter');
+    await still('tour-mention-link');
+    // Undo then redo the last insert.
+    await k.press(`${mod}+z`);
+    await page.waitForTimeout(300);
+    await still('tour-undo');
+    await k.press(`${mod}+Shift+z`);
+    await page.waitForTimeout(300);
+    await still('tour-redo');
+    // Paste plain text and rich text.
+    await k.press('Enter');
+    await page.evaluate(() => {
+      const target = document.activeElement;
+      const paste = (kind, value) => {
+        const data = new DataTransfer();
+        data.setData('text/plain', kind === 'plain' ? value : value.replace(/<[^>]+>/g, ''));
+        if (kind === 'html') data.setData('text/html', value);
+        target.dispatchEvent(new ClipboardEvent('paste', { clipboardData: data, bubbles: true, cancelable: true }));
+      };
+      paste('plain', 'Pasted plain line one\nPasted plain line two');
+      paste('html', '<p>Rich <strong>bold</strong> and <em>italic</em> with a <a href="https://example.org">link</a></p><ul><li>rich item</li></ul>');
+    });
+    await page.waitForTimeout(800);
+    await still('tour-pasted');
+    // A table from the slash menu.
+    await k.press('Enter');
+    await k.type('/table');
+    await page.waitForTimeout(400);
+    await k.press('Enter');
+    await page.waitForTimeout(400);
+    await k.type('Cell A');
+    await k.press('Tab');
+    await k.type('Cell B');
+    await page.waitForTimeout(800);
+    await still('tour-table');
+    await page.evaluate(() => scrollTo(0, 0));
+    await page.locator('.bn-editor').evaluate((el) => el.closest('main, [data-slot=page-body], .overflow-y-auto')?.scrollTo?.(0, 0));
+    await page.waitForTimeout(1500);
+    await still('tour-whole-top');
+    await page.locator('.tableWrapper').last().scrollIntoViewIfNeeded();
+    await still('tour-whole-bottom');
+    const e = await until(async () => {
+      const x = await exported(id);
+      return x.markdown.includes('Cell B') ? x : undefined;
+    }, 'the tour page to save');
+    return { fits: await fits(), markdown: e.markdown, types: e.blocks.map((b) => b.type) };
+  });
+};
