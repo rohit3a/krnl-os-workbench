@@ -1,0 +1,10 @@
+name: runner-check
+on: workflow_dispatch
+permissions: {}
+jobs:
+  check:
+    runs-on: [self-hosted, gate-check]
+    steps:
+      - run: echo "first step ran"
+      - if: always()
+        run: echo "always step ran"
