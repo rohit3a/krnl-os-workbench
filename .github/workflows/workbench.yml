@@ -1,0 +1,104 @@
+name: Workbench
+run-name: "${{ inputs.note || inputs.job }} on ${{ inputs.ref }}"
+
+# Runs one script against one commit of KRNL OS on a GitHub-hosted runner and keeps what it writes.
+# It is for checks that the pull request workflows do not run: a browser journey with screenshots,
+# one test in a loop, a build on macOS or Windows. The script comes from a branch of this repository
+# and the code from the public KRNL OS repository or its CI mirror. There are no secrets here.
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branch, tag or commit of the code to check
+        required: true
+      job:
+        description: Branch of this repository that holds the script
+        required: true
+      entry:
+        description: Script to run, relative to that branch
+        default: job/run.sh
+      repo:
+        description: Where the code comes from
+        type: choice
+        options: [rohit3a/krnl-os-ci, KRNL-Studio/krnl-os]
+        default: rohit3a/krnl-os-ci
+      os:
+        type: choice
+        options: [linux, mac, windows]
+        default: linux
+      rust:
+        description: Set up Rust and its build cache
+        type: boolean
+        default: false
+      note:
+        description: A short name for the run
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ${{ inputs.os == 'mac' && 'macos-15' || inputs.os == 'windows' && 'windows-2025' || 'ubuntu-24.04' }}
+    timeout-minutes: 120
+    defaults:
+      run:
+        shell: bash
+    env:
+      WB_HOME: ${{ github.workspace }}/wb
+      WB_OUT: ${{ github.workspace }}/out
+      WB_ENTRY: ${{ inputs.entry }}
+      ATLAS_VERIFY_OUT: ${{ github.workspace }}/out/evidence
+      CARGO_TERM_COLOR: never
+    steps:
+      - name: Check out the script
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.job }}
+          path: wb
+          persist-credentials: false
+      - name: Check out the code
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ inputs.repo }}
+          ref: ${{ inputs.ref }}
+          path: repo
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: |
+            repo/hub/package-lock.json
+            repo/packages/*/package-lock.json
+      - name: Read the Rust version
+        if: inputs.rust
+        id: rust
+        run: echo "version=$(sed -n 's/^channel = "\(.*\)"$/\1/p' repo/krnl/rust-toolchain.toml)" >> "$GITHUB_OUTPUT"
+      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # master, 16 Oct 2026
+        if: inputs.rust
+        with:
+          toolchain: ${{ steps.rust.outputs.version }}
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        if: inputs.rust
+        with:
+          workspaces: repo/krnl
+          shared-key: workbench-${{ inputs.os }}
+          cache-on-failure: true
+      - name: Run the script
+        working-directory: repo
+        run: |
+          mkdir -p "$WB_OUT"
+          case "$WB_ENTRY" in
+            /* | *..*) echo "::error::entry must be a path inside the job branch"; exit 2 ;;
+          esac
+          bash "$WB_HOME/$WB_ENTRY" 2>&1 | tee "$WB_OUT/run.log"
+      - name: Keep what the script wrote
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: out
+          path: out
+          if-no-files-found: ignore
+          retention-days: 5
