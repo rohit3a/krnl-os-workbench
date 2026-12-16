@@ -1,0 +1,10 @@
+vitest exit 0
+[2m Test Files [22m [1m[32m254 passed[39m[22m[90m (254)[39m
+[2m      Tests [22m [1m[32m2745 passed[39m[22m[2m | [22m[33m1 skipped[39m[90m (2746)[39m
+lint exit 0
+build exit 0
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.[39m
+[32m✓ built in 1.28s[39m

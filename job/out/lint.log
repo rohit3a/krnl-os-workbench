@@ -1,0 +1,551 @@
+
+> atlas-hub@0.1.0 lint
+> npm run typecheck && NODE_OPTIONS=--max-old-space-size=4096 eslint .  --ext ts,tsx --report-unused-disable-directives
+
+
+> atlas-hub@0.1.0 typecheck
+> tsc -b
+
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/convex/accountDeletion.ts
+  41:8   warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  54:8   warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  59:10  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/convex/agentApi.ts
+  1127:10   warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  1405:14   warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  2857:145  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  2862:125  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  2911:8    warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/convex/agentLive.ts
+  61:123  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  74:10   warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/convex/databases.ts
+   319:6   warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  1111:8   warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  1201:12  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  1221:10  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  1227:12  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/convex/docs.ts
+  58:8  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/convex/history.ts
+  630:6   warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  676:34  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/convex/inbox.ts
+  44:6  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/convex/keys.ts
+  138:79  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/convex/knowledge.ts
+    86:10  warning  'pageValidator' is defined but only used as a type. Allowed unused vars must match /^_/u      @typescript-eslint/no-unused-vars
+   292:10  warning  'searchValidator' is defined but only used as a type. Allowed unused vars must match /^_/u    @typescript-eslint/no-unused-vars
+   767:10  warning  'metadataValidator' is defined but only used as a type. Allowed unused vars must match /^_/u  @typescript-eslint/no-unused-vars
+  1124:10  warning  'importValidator' is defined but only used as a type. Allowed unused vars must match /^_/u    @typescript-eslint/no-unused-vars
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/convex/lib/access.ts
+  105:6    warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  113:6    warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  196:20   warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  197:151  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  198:124  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  199:21   warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  200:196  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  201:169  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  214:193  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  215:188  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  734:6    warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/convex/members.ts
+  383:8   warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  399:8   warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  408:8   warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  418:10  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  427:8   warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+  441:8   warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/convex/runLimits.ts
+  189:67  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/convex/runs.ts
+  55:33  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/convex/workspaceDeletion.ts
+  35:6  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/convex/workspaces.ts
+  73:8  warning  Avoid calling `.filter()` on a Convex database query; it can be inefficient (see Convex query best practices). If you have a real reason to use it, disable with `// eslint-disable-next-line @convex-dev/no-filter-in-query`  @convex-dev/no-filter-in-query
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/preview/authkit.tsx
+  11:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/preview/convex-react.tsx
+    8:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   16:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   56:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   66:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   72:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  102:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  103:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/preview/gallery/main.tsx
+  34:10  warning  Fast refresh only works when a file has exports. Move your component(s) to a separate file  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/preview/gallery/primitives/controls.tsx
+  203:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option  react-refresh/only-export-components
+  215:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option  react-refresh/only-export-components
+  398:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option  react-refresh/only-export-components
+  478:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/preview/gallery/primitives/list-row.tsx
+  116:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option  react-refresh/only-export-components
+  200:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option  react-refresh/only-export-components
+  245:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/preview/gallery/primitives/selection.tsx
+  22:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option  react-refresh/only-export-components
+  63:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/preview/gallery/primitives/shell.tsx
+  13:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/preview/gallery/primitives/states.tsx
+   23:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 react-refresh/only-export-components
+   35:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 react-refresh/only-export-components
+   54:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 react-refresh/only-export-components
+  128:5   warning  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/preview/gallery/primitives/states.tsx:128:5
+  126 |   const [data, setData] = useState<(typeof ISSUES)[number][] | undefined>(undefined);
+  127 |   useEffect(() => {
+> 128 |     setData(undefined);
+      |     ^^^^^^^ Avoid calling setState() directly within an effect
+  129 |     if (hold) return;
+  130 |     const t = setTimeout(() => setData(outcome === 'rows' ? [...ISSUES] : []), ms);
+  131 |     return () => clearTimeout(t);  react-hooks/set-state-in-effect
+  136:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/preview/gallery/primitives/texture.tsx
+   46:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option  react-refresh/only-export-components
+   79:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option  react-refresh/only-export-components
+   95:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option  react-refresh/only-export-components
+  108:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/agents/PortMoved.tsx
+  23:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/appPages/available.tsx
+  13:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/attachments/useRemoveFiles.tsx
+  10:10  warning  Fast refresh only works when a file only exports components. Move your component(s) to a separate file. If all exports are HOCs, add them to the `extraHOCs` option  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/backend/react.tsx
+  41:7  warning  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/backend/react.tsx:41:7
+  39 |     if (isLoading) return;
+  40 |     if (isAuthenticated) {
+> 41 |       setConfirmed(null);
+     |       ^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  42 |       client.setAuth(fetchAccessToken, (ok) => setConfirmed(ok));
+  43 |       setErrorReportAuth(() => fetchAccessToken({ forceRefreshToken: false }));
+  44 |     } else {  react-hooks/set-state-in-effect
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/boards/BoardPage.tsx
+  209:7   warning  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/boards/BoardPage.tsx:209:7
+  207 |   useEffect(() => {
+  208 |     if (load && after === null) {
+> 209 |       setAfter(load.snapshotAt);
+      |       ^^^^^^^^ Avoid calling setState() directly within an effect
+  210 |       setName(load.name);
+  211 |     }
+  212 |   }, [load, after]);                                                  react-hooks/set-state-in-effect
+  214:15  warning  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/boards/BoardPage.tsx:214:15
+  212 |   }, [load, after]);
+  213 |   useEffect(() => {
+> 214 |     if (load) setName(load.name);
+      |               ^^^^^^^ Avoid calling setState() directly within an effect
+  215 |   }, [load?.name]); // eslint-disable-line react-hooks/exhaustive-deps
+  216 |
+  217 |   const boardsForLinks = useMemo(  react-hooks/set-state-in-effect
+  248:5   warning  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/boards/BoardPage.tsx:248:5
+  246 |   useEffect(() => {
+  247 |     if (!ready || !askedCard) return;
+> 248 |     setTalk(askedCard);
+      |     ^^^^^^^ Avoid calling setState() directly within an effect
+  249 |     push('showCard', askedCard);
+  250 |     setParams(
+  251 |       (now) => {                                              react-hooks/set-state-in-effect
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/chat/ChatView.tsx
+  54:17  warning  Error: Cannot call impure function during render
+
+`Date.now` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/chat/ChatView.tsx:54:17
+  52 |   const { user } = useAuth();
+  53 |   return useMutation(api.messages.deliver).withOptimisticUpdate((store, a) => {
+> 54 |     const now = Date.now();
+     |                 ^^^^^^^^^^ Cannot call impure function
+  55 |     const temp: Item = {
+  56 |       message: {
+  57 |         _id: `pending-${now}` as Id<'messages'>,  react-hooks/purity
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/chat/Composer.tsx
+  27:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/components/SelectionBar.tsx
+  101:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/components/StatusGlyph.tsx
+   46:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  112:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/components/ui/badge.tsx
+   10:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  115:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/components/ui/button.tsx
+  76:18  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/components/ui/context-menu.tsx
+   62:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   70:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   78:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  298:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/components/ui/dialog.tsx
+  35:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/components/ui/dropdown-menu.tsx
+  15:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/components/ui/empty.tsx
+  50:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/components/ui/filter-chip.tsx
+  19:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/components/ui/sidebar.tsx
+  737:3  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  738:3  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/components/ui/skeleton.tsx
+  21:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/components/ui/tabs.tsx
+  81:52  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/databases/Subitems.tsx
+  61:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/docs/DocContextRail.tsx
+  78:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/docs/DocProperties.tsx
+  85:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/export/ExportCard.tsx
+  16:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  19:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  27:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/folders/FolderUI.tsx
+   93:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  342:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/homes/CloudSignIn.tsx
+   13:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+   31:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  107:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/homes/HomeBadge.tsx
+   7:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  17:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/homes/HomeSwitcher.tsx
+  24:10  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  27:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  35:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/issues/IssueFamily.tsx
+  28:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/issues/IssueFilters.tsx
+  67:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/issues/IssueReviews.tsx
+  29:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  36:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/issues/IssuesPage.tsx
+  93:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/issues/MyIssues.tsx
+  22:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/issues/WorkQueue.tsx
+  32:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/issues/meta.tsx
+  19:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  22:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  32:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  56:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  70:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  74:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/issues/useBulkJob.tsx
+  18:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           react-refresh/only-export-components
+  32:5   warning  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/issues/useBulkJob.tsx:32:5
+  30 |   useEffect(() => {
+  31 |     if (!jobId || !job?.finished) return;
+> 32 |     setJobId(null);
+     |     ^^^^^^^^ Avoid calling setState() directly within an effect
+  33 |     if (job.kind === 'undo') {
+  34 |       const later = job.kept ? ` ${count(job.kept)} later ${job.kept === 1 ? 'change' : 'changes'} kept.` : '';
+  35 |       toast.success(  react-hooks/set-state-in-effect
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/knowledge/DocBadges.tsx
+  24:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/knowledge/ImportDocument.tsx
+  48:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/knowledge/rows.tsx
+  15:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  16:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  62:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  67:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  75:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/lib/desktopNavigation.ts
+  65:5  warning  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/lib/desktopNavigation.ts:65:5
+  63 |   useEffect(() => {
+  64 |     if (!here) return;
+> 65 |     setOpen(true);
+     |     ^^^^^^^ Avoid calling setState() directly within an effect
+  66 |     write(key, '1');
+  67 |   }, [here, key]);
+  68 |   const changeOpen = (next: boolean) => {  react-hooks/set-state-in-effect
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/lib/theme.tsx
+  56:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/pages/ProjectSettings.tsx
+   37:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  215:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/pages/Settings.tsx
+   100:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         react-refresh/only-export-components
+   124:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         react-refresh/only-export-components
+   775:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         react-refresh/only-export-components
+   787:15  warning  Error: Cannot call impure function during render
+
+`Date.now` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/pages/Settings.tsx:787:15
+  785 |   const codes = useQuery(api.rooms.listCodes, { workspaceId: w.workspace._id });
+  786 |   const revoke = useMutation(api.rooms.revokeCode);
+> 787 |   const now = Date.now();
+      |               ^^^^^^^^^^ Cannot call impure function
+  788 |   return (
+  789 |     <QueryState
+  790 |       data={codes}  react-hooks/purity
+  1051:15  warning  Error: Cannot call impure function during render
+
+`Date.now` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/pages/Settings.tsx:1051:15
+  1049 |   const [limits, setLimits] = useState<DevicePolicy | null>(null);
+  1050 |   const phone = useIsMobile();
+> 1051 |   const now = Date.now();
+       |               ^^^^^^^^^^ Cannot call impure function
+  1052 |   return (
+  1053 |     <QueryState
+  1054 |       data={keys}                              react-hooks/purity
+  1168:15  warning  Error: Cannot call impure function during render
+
+`Date.now` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/pages/Settings.tsx:1168:15
+  1166 |   const revoke = useMutation(api.keys.revoke);
+  1167 |   const [making, setMaking] = useState(false);
+> 1168 |   const now = Date.now();
+       |               ^^^^^^^^^^ Cannot call impure function
+  1169 |   return (
+  1170 |     <SettingsList
+  1171 |       title="Keys for bots and scripts"          react-hooks/purity
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/pages/SettingsSection.tsx
+  236:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/pages/SettingsServerDevices.tsx
+  121:10  warning  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/pages/SettingsServerDevices.tsx:121:10
+  119 |   }, [call, home, local]);
+  120 |   useEffect(() => {
+> 121 |     void load();
+      |          ^^^^ Avoid calling setState() directly within an effect
+  122 |   }, [load]);
+  123 |
+  124 |   if (!state) return null;  react-hooks/set-state-in-effect
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/pages/WelcomeJoiner.tsx
+  38:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       react-refresh/only-export-components
+  52:39  warning  Error: Cannot call impure function during render
+
+`Date.now` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/pages/WelcomeJoiner.tsx:52:39
+  50 |  * started covers that).
+  51 |  */
+> 52 | export function WelcomeJoiner({ now = Date.now() }: { now?: number }) {
+     |                                       ^^^^^^^^^^ Cannot call impure function
+  53 |   const w = useWorkspace();
+  54 |   const local = useLocality() === 'local';
+  55 |   const [gone, setGone] = useState(() => seen(w.me._id));  react-hooks/purity
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/pages/landing/motion.tsx
+    4:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 react-refresh/only-export-components
+    8:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 react-refresh/only-export-components
+   15:7   warning  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/pages/landing/motion.tsx:15:7
+  13 |     if (!el || seen) return;
+  14 |     if (prefersReducedMotion() || !('IntersectionObserver' in window)) {
+> 15 |       setSeen(true);
+     |       ^^^^^^^ Avoid calling setState() directly within an effect
+  16 |       return;
+  17 |     }
+  18 |     const io = new IntersectionObserver(  react-hooks/set-state-in-effect
+   35:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 react-refresh/only-export-components
+  114:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/rules/WorkingRules.tsx
+   46:7   warning  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/rules/WorkingRules.tsx:46:7
+  44 |   useEffect(() => {
+  45 |     if (rules && !dirty && !busy) {
+> 46 |       setBase(rules.revision);
+     |       ^^^^^^^ Avoid calling setState() directly within an effect
+  47 |       setSavedText(rules.text);
+  48 |       setDraft(rules.text);
+  49 |     }  react-hooks/set-state-in-effect
+  151:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                react-refresh/only-export-components
+  154:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/shell/Avatar.tsx
+   6:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  10:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/shell/ColourPicker.tsx
+  13:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  20:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/shell/NewProjectDialog.tsx
+  17:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/shell/NotFound.tsx
+  23:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/shell/OfflineBar.tsx
+  16:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/shell/PanelBoundary.tsx
+  17:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  24:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  36:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/shell/ProjectTabs.tsx
+  22:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  35:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  53:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/src/shell/QueryState.tsx
+  39:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  42:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  48:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  65:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+✖ 177 problems (0 errors, 177 warnings)
+

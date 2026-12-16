@@ -1,0 +1,1613 @@
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub[39m
+
+systemd scope tests: RUN (systemd-run --user --scope works here)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+    at HTMLDivElement.appendChild (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:314:48)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14218:22)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14236:11)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+    at HTMLDivElement.appendChild (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:314:48)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14218:22)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14236:11)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+    at HTMLDivElement.appendChild (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:314:48)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14218:22)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14236:11)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+    at HTMLDivElement.appendChild (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:314:48)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14218:22)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14236:11)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+    at HTMLDivElement.appendChild (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:314:48)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14218:22)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14236:11)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+    at HTMLDivElement.appendChild (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:314:48)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14218:22)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14236:11)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+    at HTMLDivElement.appendChild (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:314:48)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14218:22)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14236:11)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+    at HTMLDivElement.appendChild (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:314:48)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14218:22)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14236:11)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+    at HTMLDivElement.appendChild (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:314:48)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14218:22)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14236:11)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+    at HTMLDivElement.appendChild (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:314:48)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14218:22)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14236:11)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+    at HTMLDivElement.appendChild (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:314:48)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14218:22)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14236:11)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+    at HTMLDivElement.appendChild (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:314:48)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14218:22)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14236:11)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+    at HTMLDivElement.appendChild (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:314:48)
+    at insertOrAppendPlacementNode (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14263:62)
+    at insertOrAppendPlacementNode (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14276:11)
+    at insertOrAppendPlacementNode (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14276:11)
+    at commitPlacement (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14337:11)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+    at HTMLDivElement.appendChild (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:314:48)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14218:22)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14236:11)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+    at HTMLDivElement.appendChild (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:314:48)
+    at insertOrAppendPlacementNode (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14263:62)
+    at insertOrAppendPlacementNode (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14276:11)
+    at insertOrAppendPlacementNode (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14276:11)
+    at commitPlacement (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14337:11)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+    at HTMLDivElement.appendChild (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:314:48)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14218:22)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14236:11)
+    at insertOrAppendPlacementNodeIntoContainer (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14236:11)
+    at commitPlacement (/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/react-dom/cjs/react-dom-client.development.js:14348:11)
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+ [32m✓[39m [30m[43m app [49m[39m src/components/intelligent-ui/__tests__/render.test.tsx [2m([22m[2m39 tests[22m[2m)[22m[33m 919[2mms[22m[39m
+[90mstderr[2m | src/homes/__tests__/switcher.test.tsx[2m > [22m[2mHomesRoot[2m > [22m[2mopens each home on a client of its own, closes the last one, and asks for a token it does not have
+[22m[39mAn update to ManageHomesDialog inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to Switcher inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | src/homes/__tests__/switcher.test.tsx[2m > [22m[2mHomesRoot[2m > [22m[2mthe switcher floats wherever the sidebar is not, and an error in a home keeps the way back (#12)
+[22m[39mAn update to HomesRoot inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | src/homes/__tests__/switcher.test.tsx[2m > [22m[2mHomesRoot[2m > [22m[2mthe switcher floats wherever the sidebar is not, and an error in a home keeps the way back (#12)
+[22m[39mError: The workspace list could not be read.
+    at Broken [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39msrc/homes/__tests__/switcher.test.tsx:557:13[90m)[39m
+    at Object.react_stack_bottom_frame [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:28571:20[90m)[39m
+    at renderWithHooks [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:8030:22[90m)[39m
+    at updateFunctionComponent [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:10569:19[90m)[39m
+    at beginWork [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:12205:18[90m)[39m
+    at runWithFiberInDEV [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:1048:13[90m)[39m
+    at performUnitOfWork [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:19176:22[90m)[39m
+    at workLoopSync [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:19004:41[90m)[39m
+    at renderRootSync [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:18985:11[90m)[39m
+    at performWorkOnRoot [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:18094:35[90m)[39m {
+  [stack]: [36m[Getter/Setter][39m,
+  [message]: [32m'The workspace list could not be read.'[39m
+}
+
+The above error occurred in the <Broken> component.
+
+React will try to recreate this component tree from scratch using the error boundary you provided, HomeErrorBoundary.
+
+
+[90mstderr[2m | src/homes/__tests__/switcher.test.tsx[2m > [22m[2mHomesRoot[2m > [22m[2ma home removed in another window opens Local at its root, and Back to a removed home goes to the root too (R2 #6)
+[22m[39mAn update to ManageHomesDialog inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to Switcher inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | src/homes/__tests__/switcher.test.tsx[2m > [22m[2mHomesRoot[2m > [22m[2ma home removed in another window opens Local at its root, and Back to a removed home goes to the root too (R2 #6)
+[22m[39mAn update to ManageHomesDialog inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to Switcher inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ [32m✓[39m [30m[43m app [49m[39m src/homes/__tests__/switcher.test.tsx [2m([22m[2m23 tests[22m[2m)[22m[33m 1301[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/lint-rules.test.ts [2m([22m[2m156 tests[22m[2m)[22m[33m 1021[2mms[22m[39m
+   [32m✓[39m the overhaul rules hold everywhere [2m(2)[22m
+     [33m[2m✓[22m[39m in folders no wave 3 screen owned, and outside src[33m 700[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/homes/__tests__/cloud.test.tsx [2m([22m[2m27 tests[22m[2m)[22m[33m 493[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/components/intelligent-ui/__tests__/resolve.test.ts [2m([22m[2m61 tests[22m[2m)[22m[32m 138[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/history-cli.test.ts [2m([22m[2m16 tests[22m[2m)[22m[33m 302[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/list-row.test.ts [2m([22m[2m26 tests[22m[2m)[22m[33m 375[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/knowledge-cli.test.ts [2m([22m[2m22 tests[22m[2m)[22m[33m 375[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/atlas-kit.test.ts [2m([22m[2m27 tests[22m[2m)[22m[33m 5118[2mms[22m[39m
+   [33m[2m✓[22m[39m a correctly signed kit is checked, downloaded, verified and swapped in[33m 784[2mms[22m[39m
+   [33m[2m✓[22m[39m a tampered file is refused, and the current kit is left untouched[33m 334[2mms[22m[39m
+   [33m[2m✓[22m[39m a kit signed before the installed one is not applied[33m 520[2mms[22m[39m
+   [33m[2m✓[22m[39m a download over 2 MB is refused[33m 376[2mms[22m[39m
+   [33m[2m✓[22m[39m the next try after an interrupted swap finishes it without downloading again[33m 331[2mms[22m[39m
+   [33m[2m✓[22m[39m an explicit recovery age limit leaves the kit untouched until the journal is old enough[33m 347[2mms[22m[39m
+   [33m[2m✓[22m[39m manual bootstrap installs every signed dependency while preserving paired config[33m 443[2mms[22m[39m
+   [33m[2m✓[22m[39m manual bootstrap refuses a signed kit missing its verifier or tampered new catalog without replacing the old kit[33m 305[2mms[22m[39m
+   [33m[2m✓[22m[39m the setup bootstrap installs a kit vouched for by the key in the command, and refuses any other[33m 359[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/ui-contracts.test.ts [2m([22m[2m30 tests[22m[2m)[22m[32m 235[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/atlas-mcp-register.test.ts [2m([22m[2m24 tests[22m[2m)[22m[33m 2202[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/homes/__tests__/routing.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 55[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/shell-2a.test.ts [2m([22m[2m29 tests[22m[2m)[22m[33m 488[2mms[22m[39m
+[90mstderr[2m | tests/github-device.test.ts[2m > [22m[2ma build without the App says why and connects with a personal access token
+[22m[39mAn update to DeviceSignIn inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/github-device.test.ts[2m > [22m[2ma refused token asks for a new one and the field never keeps it
+[22m[39mAn update to DeviceSignIn inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ [32m✓[39m [30m[43m app [49m[39m src/components/intelligent-ui/__tests__/widgetBridge.test.ts [2m([22m[2m34 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+[90mstderr[2m | tests/github-device.test.ts[2m > [22m[2ma sign-in with KRNL OS's OAuth App offers nothing to install
+[22m[39mAn update to DeviceSignIn inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/github-device.test.ts[2m > [22m[2ma sign-in with KRNL OS's OAuth App offers nothing to install
+[22m[39mAn update to AddRepo inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/github-device.test.ts[2m > [22m[2ma sign-in with a GitHub App still offers to install it
+[22m[39mAn update to DeviceSignIn inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/github-device.test.ts[2m > [22m[2ma sign-in with a GitHub App still offers to install it
+[22m[39mAn update to AddRepo inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/github-device.test.ts[2m > [22m[2mthe desktop polls GitHub: a repository says when it was checked and has the moving issues switch
+[22m[39mTypeError: Cannot read properties of undefined (reading 'catch')
+    at run [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39msrc/github/GitHubDialog.tsx:482:42[90m)[39m
+    at onCheckedChange [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39msrc/github/GitHubDialog.tsx:535:64[90m)[39m
+    at onChange [90m(file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4m@base-ui/react[24m/switch/root/SwitchRoot.mjs:163:24[90m)[39m
+    at executeDispatch [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:20804:9[90m)[39m
+    at runWithFiberInDEV [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:1048:13[90m)[39m
+    at processDispatchQueue [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:20854:19[90m)[39m
+    at [90m/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:21423:9
+    at batchedUpdates$1 [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:3437:40[90m)[39m
+    at dispatchEventForPluginEventSystem [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:21008:7[90m)[39m
+    at dispatchEvent [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:26142:11[90m)[39m
+TypeError: Cannot read properties of undefined (reading 'catch')
+    at run [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39msrc/github/GitHubDialog.tsx:482:42[90m)[39m
+    at onCheckedChange [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39msrc/github/GitHubDialog.tsx:535:64[90m)[39m
+    at onChange [90m(file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4m@base-ui/react[24m/switch/root/SwitchRoot.mjs:163:24[90m)[39m
+    at executeDispatch [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:20804:9[90m)[39m
+    at runWithFiberInDEV [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:1048:13[90m)[39m
+    at processDispatchQueue [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:20854:19[90m)[39m
+    at [90m/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:21423:9
+    at batchedUpdates$1 [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:3434:40[90m)[39m
+    at dispatchEventForPluginEventSystem [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:21008:7[90m)[39m
+    at dispatchEvent [90m(/home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/[39mnode_modules/[4mreact-dom[24m/cjs/react-dom-client.development.js:26142:11[90m)[39m
+
+ [32m✓[39m [30m[43m app [49m[39m tests/github-device.test.ts [2m([22m[2m15 tests[22m[2m)[22m[33m 374[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/controls.test.ts [2m([22m[2m27 tests[22m[2m)[22m[33m 409[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/redact.test.ts [2m([22m[2m67 tests[22m[2m)[22m[33m 811[2mms[22m[39m
+   [33m[2m✓[22m[39m any two samples side by side read the same the second time, and keep no secret the old rules took out[33m 347[2mms[22m[39m
+[90mstderr[2m | tests/settings-deletion.test.ts[2m > [22m[2mdesktop workspace: a reauth refusal offers system authentication, then sends the same value once more
+[22m[39mAn update to TypedConfirm inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/settings-deletion.test.ts[2m > [22m[2mdesktop local profile: a reauth refusal offers system authentication, then sends the same value once more
+[22m[39mAn update to TypedConfirm inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/settings-deletion.test.ts[2m > [22m[2mdesktop workspace: a refused prompt shows its words and can be tried again
+[22m[39mAn update to TypedConfirm inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to TypedConfirm inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/settings-deletion.test.ts[2m > [22m[2mdesktop workspace: a refused prompt shows its words and can be tried again
+[22m[39mAn update to TypedConfirm inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/settings-deletion.test.ts[2m > [22m[2mdesktop local profile: a refused prompt shows its words and can be tried again
+[22m[39mAn update to TypedConfirm inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to TypedConfirm inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/settings-deletion.test.ts[2m > [22m[2mdesktop local profile: a refused prompt shows its words and can be tried again
+[22m[39mAn update to TypedConfirm inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/settings-deletion.test.ts[2m > [22m[2mdesktop workspace: linux_policy_missing shows Linux guidance and does not schedule deletion
+[22m[39mAn update to TypedConfirm inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to TypedConfirm inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/settings-deletion.test.ts[2m > [22m[2mdesktop local profile: linux_auth_session_unavailable shows Linux guidance and does not schedule deletion
+[22m[39mAn update to TypedConfirm inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to TypedConfirm inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ [32m✓[39m [30m[43m app [49m[39m tests/settings-deletion.test.ts [2m([22m[2m20 tests[22m[2m)[22m[32m 181[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/history-label.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/settings-screens.test.ts [2m([22m[2m24 tests[22m[2m)[22m[32m 202[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/connectors-settings.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 182[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/agent-parity.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/contrast-tokens.test.ts [2m([22m[2m276 tests[22m[2m)[22m[32m 34[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/backup-workflow.test.ts [2m([22m[2m16 tests[22m[2m)[22m[33m 1571[2mms[22m[39m
+   [33m[2m✓[22m[39m backup: a listing that arrives in parts, with the documents table first, is still a backup[33m 364[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/components/intelligent-ui/__tests__/schema.test.ts [2m([22m[2m40 tests[22m[2m)[22m[32m 109[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/homes/__tests__/homeData.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 21[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/atlas-live.test.ts [2m([22m[2m10 tests[22m[2m)[22m[33m 2193[2mms[22m[39m
+   [33m[2m✓[22m[39m a live watch whose first query fails asks again[33m 2024[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/canvasRebase.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 30[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/devmode-handoff.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 89[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/homes/__tests__/registry.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/chat-mentions.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/doc-issue-keys.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 94[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/atlas-runner-sessions.test.ts [2m([22m[2m13 tests[22m[2m)[22m[33m 22410[2mms[22m[39m
+   [33m[2m✓[22m[39m a fresh Claude Code run is given its session id, and reports it[33m 1189[2mms[22m[39m
+   [33m[2m✓[22m[39m a Claude Code run resumes its conversation where it was made[33m 1191[2mms[22m[39m
+   [33m[2m✓[22m[39m an interactive session that has ended is resumed in the folder its own transcript names (KOB-15)[33m 1177[2mms[22m[39m
+   [33m[2m✓[22m[39m an interactive session still open on the device is never resumed: the run starts fresh (KOB-15)[33m 1167[2mms[22m[39m
+   [33m[2m✓[22m[39m an ended Codex session is resumed in the folder its session file names (KOB-15)[33m 1198[2mms[22m[39m
+   [33m[2m✓[22m[39m a conversation no longer on the device, or somewhere the run may not work, starts fresh and says so[33m 2312[2mms[22m[39m
+   [33m[2m✓[22m[39m a Claude resume with a refusal in its output ends after one command even without acted[33m 1155[2mms[22m[39m
+   [33m[2m✓[22m[39m a fresh Codex run reports the session Codex made for it, and no one else's[33m 1155[2mms[22m[39m
+   [33m[2m✓[22m[39m a fresh Codex run whose session cannot be told apart reports none[33m 1152[2mms[22m[39m
+   [33m[2m✓[22m[39m a Codex run uses exec resume in its directory and ends after one command if it fails[33m 2352[2mms[22m[39m
+   [33m[2m✓[22m[39m a resume that worked before failing ends after one command even when acted is false[33m 1162[2mms[22m[39m
+   [33m[2m✓[22m[39m a resumed run that did something in Atlas and failed at once is not started again[33m 3396[2mms[22m[39m
+   [33m[2m✓[22m[39m a session file a run planted for an older session is not taken as the run's own[33m 3802[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/states.test.ts [2m([22m[2m29 tests[22m[2m)[22m[32m 118[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/css-type-scale.test.ts [2m([22m[2m93 tests[22m[2m)[22m[32m 25[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/appPages/__tests__/route.test.tsx [2m([22m[2m11 tests[22m[2m)[22m[32m 124[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/homes/__tests__/serverDevices.test.tsx [2m([22m[2m9 tests[22m[2m)[22m[32m 203[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/nativeDocSync.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 164[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/homes/__tests__/move.test.tsx [2m([22m[2m8 tests[22m[2m)[22m[33m 1822[2mms[22m[39m
+   [32m✓[39m moving a home [2m(8)[22m
+     [33m[2m✓[22m[39m a move starts with the home named by its sign-in, never a token, and shows its progress[33m 458[2mms[22m[39m
+     [33m[2m✓[22m[39m a move that stopped says nothing was lost, and a finished one opens the workspace there[33m 848[2mms[22m[39m
+     [33m[2m✓[22m[39m a move that could not put things back never says this Mac takes changes again[33m 425[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/command-menu.test.ts [2m([22m[2m11 tests[22m[2m)[22m[33m 532[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/atlas-runner-levels.test.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 14812[2mms[22m[39m
+   [33m[2m✓[22m[39m a chat run has only the KRNL OS tools, in an empty folder of its own, whatever folder it asks for[33m 2312[2mms[22m[39m
+   [33m[2m✓[22m[39m a claim that does not say how far the run reaches is a chat run[33m 1144[2mms[22m[39m
+   [33m[2m✓[22m[39m an agent with a command line of its own takes no chat run[33m 584[2mms[22m[39m
+   [33m[2m✓[22m[39m an edit run works only inside the projects folder[33m 3405[2mms[22m[39m
+   [33m[2m✓[22m[39m the whole home folder an older setup gave is no projects folder: edit runs work in a folder of their own, and the hub is told[33m 1217[2mms[22m[39m
+   [33m[2m✓[22m[39m --projects sets the folder edit runs work in, and never the whole home folder, a drive or the kit’s own folder[33m 1462[2mms[22m[39m
+   [33m[2m✓[22m[39m in a run that is not an edit run, the MCP server offers no tool that reads the device’s files[33m 4613[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/issue-view.test.ts [2m([22m[2m25 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/native-mcp-handoff.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 158[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/appPages/__tests__/create.test.tsx [2m([22m[2m8 tests[22m[2m)[22m[33m 317[2mms[22m[39m
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe setting[2m > [22m[2mNone removes the field
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe setting[2m > [22m[2mNone removes the field
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe setting[2m > [22m[2mfollows a change made in another window
+[22m[39mThe current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe setting[2m > [22m[2mfollows a change made in another window
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe setting[2m > [22m[2ma choice storage refuses still lasts for the page
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe field[2m > [22m[2mis out of reach and under the content
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe field[2m > [22m[2mis out of reach and under the content
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe field[2m > [22m[2mDither draws once, then once per step, and stops while off screen
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe field[2m > [22m[2mDither draws once, then once per step, and stops while off screen
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe field[2m > [22m[2mstops while the window is blurred or the page hidden
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe field[2m > [22m[2mstops while the window is blurred or the page hidden
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe field[2m > [22m[2ma resize redraws once after it settles, and a report of the same size not at all
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe field[2m > [22m[2ma resize redraws once after it settles, and a report of the same size not at all
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe field[2m > [22m[2mmoving to a screen with another pixel ratio lays the cells out again
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe field[2m > [22m[2mmoving to a screen with another pixel ratio lays the cells out again
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe field[2m > [22m[2mreduced motion is one still frame
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe field[2m > [22m[2mreduced motion is one still frame
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe field[2m > [22m[2mGrain draws once and runs no loop
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe field[2m > [22m[2mGrain draws once and runs no loop
+[22m[39mThe current testing environment is not configured to support act(...)
+
+ [32m✓[39m [30m[43m app [49m[39m tests/local-app-hides.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 178[2mms[22m[39m
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe agent glyph[2m > [22m[2monly running steps, and never in orange
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe agent glyph[2m > [22m[2monly running steps, and never in orange
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe agent glyph[2m > [22m[2ma label makes it an image, otherwise it is hidden
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe agent glyph[2m > [22m[2ma label makes it an image, otherwise it is hidden
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe cold start[2m > [22m[2mis a status on the chrome with the texture behind the mark
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe cold start[2m > [22m[2mis a status on the chrome with the texture behind the mark
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe cold start[2m > [22m[2mbuilds the mark once, so a second loading screen does not start it again
+[22m[39mThe current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/texture-field.test.ts[2m > [22m[2mthe cold start[2m > [22m[2mbuilds the mark once, so a second loading screen does not start it again
+[22m[39mThe current testing environment is not configured to support act(...)
+
+ [32m✓[39m [30m[43m app [49m[39m tests/texture-field.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 141[2mms[22m[39m
+DOMException [NotSupportedError]: Failed to load iframe page "http://localhost:3000/widget-sandbox.html". Iframe page loading is disabled.
+    at #loadPage (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:334:27)
+    at [connectedToDocument] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/html-iframe-element/HTMLIFrameElement.js:230:23)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:801:53)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [connectedToNode] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:793:58)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:421:45)
+    at [appendChild] (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/element/Element.js:1102:62)
+    at HTMLDivElement.appendChild (file:///home/runner/work/krnl-os-workbench/krnl-os-workbench/repo/hub/node_modules/happy-dom/lib/nodes/node/Node.js:314:48)
+ [32m✓[39m [30m[43m app [49m[39m src/appPages/__tests__/embed.test.tsx [2m([22m[2m7 tests[22m[2m)[22m[32m 117[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/shell-feedback.test.ts [2m([22m[2m9 tests[22m[2m)[22m[33m 328[2mms[22m[39m
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2moutside the desktop app, or in an app without the commands, there is no card
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2moutside the desktop app, or in an app without the commands, there is no card
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2moutside the desktop app, or in an app without the commands, there is no card
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2mRun agents on this computer makes a pairing code and hands it to the app, then says what krnld does
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2mRun agents on this computer makes a pairing code and hands it to the app, then says what krnld does
+[22m[39mThe current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2mRun agents on this computer makes a pairing code and hands it to the app, then says what krnld does
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2mRun agents on this computer makes a pairing code and hands it to the app, then says what krnld does
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2mRun agents on this computer makes a pairing code and hands it to the app, then says what krnld does
+[22m[39mThe current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2mRun agents on this computer makes a pairing code and hands it to the app, then says what krnld does
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2mstarting again after a stop needs no new code, and keeps running at login when asked
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2mstarting again after a stop needs no new code, and keeps running at login when asked
+[22m[39mThe current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2mstarting again after a stop needs no new code, and keeps running at login when asked
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2mstarting again after a stop needs no new code, and keeps running at login when asked
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2mstarting again after a stop needs no new code, and keeps running at login when asked
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2mstarting again after a stop needs no new code, and keeps running at login when asked
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2mstarting again after a stop needs no new code, and keeps running at login when asked
+[22m[39mThe current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2mstarting again after a stop needs no new code, and keeps running at login when asked
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2meach state is shown as krnld reports it, with the error in its own words
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2meach state is shown as krnld reports it, with the error in its own words
+[22m[39mThe current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2meach state is shown as krnld reports it, with the error in its own words
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2meach state is shown as krnld reports it, with the error in its own words
+[22m[39mThe current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2meach state is shown as krnld reports it, with the error in its own words
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2meach state is shown as krnld reports it, with the error in its own words
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2meach state is shown as krnld reports it, with the error in its own words
+[22m[39mThe current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2meach state is shown as krnld reports it, with the error in its own words
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2msomeone who cannot connect devices sees the state but no buttons
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2msomeone who cannot connect devices sees the state but no buttons
+[22m[39mThe current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2msomeone who cannot connect devices sees the state but no buttons
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2ma build without krnld shows no card, as before there was one
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2ma build without krnld shows no card, as before there was one
+[22m[39mThe current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2ma build without krnld shows no card, as before there was one
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2minside a remote home there is no card: the app runs krnld for its own core, and no code is made there
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2minside a remote home there is no card: the app runs krnld for its own core, and no code is made there
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2minside a remote home there is no card: the app runs krnld for its own core, and no code is made there
+[22m[39mThe current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2minside a remote home there is no card: the app runs krnld for its own core, and no code is made there
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2minside a remote home there is no card: the app runs krnld for its own core, and no code is made there
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2manother workspace of this core says which workspace krnld runs agents for, and offers nothing to press
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2manother workspace of this core says which workspace krnld runs agents for, and offers nothing to press
+[22m[39mThe current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2manother workspace of this core says which workspace krnld runs agents for, and offers nothing to press
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2manother workspace of this core says which workspace krnld runs agents for, and offers nothing to press
+[22m[39mThe current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2manother workspace of this core says which workspace krnld runs agents for, and offers nothing to press
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2manother workspace of this core says which workspace krnld runs agents for, and offers nothing to press
+[22m[39mThe current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2manother workspace of this core says which workspace krnld runs agents for, and offers nothing to press
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2monly a status the app sent is read, and a refusal is said in its words
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | tests/local-runner.test.ts[2m > [22m[2mConnect a device offers krnld first, on the machines krnld has builds for
+[22m[39mThe current testing environment is not configured to support act(...)
+
+ [32m✓[39m [30m[43m app [49m[39m tests/local-runner.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 94[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/native-reauth.test.ts [2m([22m[2m28 tests[22m[2m)[22m[32m 59[2mms[22m[39m
+[90mstderr[2m | tests/first-run.test.ts[2m > [22m[2mfirst run[2m > [22m[2mhosted offers an invite code as a quiet link; local never does
+[22m[39mAn update to Welcome inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/first-run.test.ts[2m > [22m[2mfirst run[2m > [22m[2moffers servers and KRNL Cloud only in the desktop app (src/homes/__tests__/cloud.test.tsx has those)
+[22m[39mAn update to Welcome inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/first-run.test.ts[2m > [22m[2mjoin with a code[2m > [22m[2ma code in the link is cleaned as the server cleans it and joins at once
+[22m[39mAn update to Join inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to Join inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/first-run.test.ts[2m > [22m[2mjoin with a code[2m > [22m[2ma refused code puts focus back in the code field
+[22m[39mAn update to Join inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to Join inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ [32m✓[39m [30m[43m app [49m[39m tests/first-run.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 176[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/databaseFormula.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 17[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/open-file.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 202[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/ridge.test.ts [2m([22m[2m21 tests[22m[2m)[22m[32m 93[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/canvasPlaces.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/knowledge-list.test.ts [2m([22m[2m22 tests[22m[2m)[22m[32m 19[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/atlas-runner.test.ts [2m([22m[2m40 tests[22m[2m | [22m[33m1 skipped[39m[2m)[22m[33m 47621[2mms[22m[39m
+   [33m[2m✓[22m[39m a run that prints its token or the device key sends neither up in its output (KOB-401)[33m 1612[2mms[22m[39m
+   [33m[2m✓[22m[39m a sealed run gets its token and heartbeats and reports its cleanup outcome[33m 2409[2mms[22m[39m
+   [33m[2m✓[22m[39m a missing launch authorisation holds the run and never starts its command[33m 1894[2mms[22m[39m
+   [33m[2m✓[22m[39m restart reports a surviving attempt without starting it again (KOB-416)[33m 500[2mms[22m[39m
+   [33m[2m✓[22m[39m a reused runner PID and temporary recovery failure do not stop later polls (KOB-416)[33m 1033[2mms[22m[39m
+   [33m[2m✓[22m[39m launch recovery retries while polling fails (KOB-416)[33m 336[2mms[22m[39m
+   [33m[2m✓[22m[39m the scratch sweep only removes old directories this configuration created (KOB-420)[33m 1369[2mms[22m[39m
+   [33m[2m✓[22m[39m a final report lost when the runner stops is sent on restart (KOB-420)[33m 307[2mms[22m[39m
+   [33m[2m✓[22m[39m a rejected key stops the active child and keeps its final report (KOB-434)[33m 380[2mms[22m[39m
+   [33m[2m✓[22m[39m a cancellation already seen during launch prevents the command from starting (KOB-508)[33m 1023[2mms[22m[39m
+   [33m[2m✓[22m[39m a cancellation settled by the permit leaves no launch record (KOB-508)[33m 1113[2mms[22m[39m
+   [33m[2m✓[22m[39m the kit waits for a newer Update press before applying a waiting release (KOB-483)[33m 1636[2mms[22m[39m
+   [33m[2m✓[22m[39m a failed pressed refresh cannot install the older waiting kit (KOB-483)[33m 1990[2mms[22m[39m
+   [33m[2m✓[22m[39m a failed newer Update refresh supersedes an in-flight download (KOB-483)[33m 367[2mms[22m[39m
+   [33m[2m✓[22m[39m a failed Update acknowledgement is retried without another press (KOB-483)[33m 1073[2mms[22m[39m
+   [33m[2m✓[22m[39m a saved Update press runs while an unsent report keeps failing (KOB-480)[33m 312[2mms[22m[39m
+   [33m[2m✓[22m[39m saved report replay retries while polling fails (KOB-480)[33m 316[2mms[22m[39m
+   [33m[2m✓[22m[39m an Update press is retried after its request file can be written (KOB-481)[33m 1126[2mms[22m[39m
+   [33m[2m✓[22m[39m a claim whose answer is lost is asked again with the same nonce, and the child starts once[33m 1475[2mms[22m[39m
+   [33m[2m✓[22m[39m if an authorising hub issues no token the child keeps the device key[33m 1494[2mms[22m[39m
+   [33m[2m✓[22m[39m a scoped SIGPIPE uses the target result through a scope stand-in (KOB-396)[33m 1106[2mms[22m[39m
+   [33m[2m✓[22m[39m a systemd-scoped target killed by SIGPIPE is reported failed (KOB-396)[33m 1135[2mms[22m[39m
+   [33m[2m✓[22m[39m [systemd] a held run is not let go of while a process it left going lives, even in a new session[33m 2074[2mms[22m[39m
+   [33m[2m✓[22m[39m [systemd] what a held run leaves going is killed after the grace, and then the run is let go of[33m 1572[2mms[22m[39m
+   [33m[2m✓[22m[39m without systemd, a held run stays held when its leader was reaped and its group may still exist (KOB-404)[33m 1398[2mms[22m[39m
+   [33m[2m✓[22m[39m without systemd, an empty leading group does not release a run (KOB-419)[33m 1398[2mms[22m[39m
+   [33m[2m✓[22m[39m the runner says it holds its runs when it polls[33m 1186[2mms[22m[39m
+   [33m[2m✓[22m[39m a target with a missing interpreter never reports started (KOB-396)[33m 1134[2mms[22m[39m
+   [33m[2m✓[22m[39m [systemd] the owner's own run is reported at once, and what it started keeps running[33m 1462[2mms[22m[39m
+   [33m[2m✓[22m[39m [systemd] when the runner stops, it stops the runs still going, not what finished owner runs left[33m 5402[2mms[22m[39m
+   [33m[2m✓[22m[39m [process group] the owner's own run is reported at once, and what it started keeps running[33m 1401[2mms[22m[39m
+   [33m[2m✓[22m[39m [process group] when the runner stops, it stops the runs still going, not what finished owner runs left[33m 5358[2mms[22m[39m
+   [33m[2m✓[22m[39m [systemd] what an owner run started outlives the runner's own service being stopped (as on an update or restart)[33m 553[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/uptime-workflow.test.ts [2m([22m[2m11 tests[22m[2m)[22m[33m 1178[2mms[22m[39m
+   [33m[2m✓[22m[39m report: the first failure does not open an issue[33m 310[2mms[22m[39m
+   [33m[2m✓[22m[39m report: while the issue is open, the same outage adds nothing and a different one adds a comment[33m 571[2mms[22m[39m
+[90mstderr[2m | tests/design-preview.test.ts[2m > [22m[2mpreview queries answer like the real client[2m > [22m[2mthe same query gives the same object until the sample data changes
+[22m[39mThe current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+
+ [32m✓[39m [30m[43m app [49m[39m tests/design-preview.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 97[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/ui-tokens.test.ts [2m([22m[2m50 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/hint-codemod.test.ts [2m([22m[2m28 tests[22m[2m)[22m[33m 1780[2mms[22m[39m
+   [32m✓[39m the command line [2m(3)[22m
+     [33m[2m✓[22m[39m a dry run writes nothing and says what it would do[33m 309[2mms[22m[39m
+     [33m[2m✓[22m[39m --check fails while something is left to change, and --write fixes it[33m 1037[2mms[22m[39m
+     [33m[2m✓[22m[39m an unknown option stops before touching anything[33m 372[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/shell-navigation.test.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 424[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/appPages/__tests__/core.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/atlas-hook.test.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 332[2mms[22m[39m
+   [33m[2m✓[22m[39m the hook tells the hub its session, never the prompt, and answers Codex with what waits[33m 322[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/setup-command.test.ts [2m([22m[2m9 tests[22m[2m)[22m[33m 446[2mms[22m[39m
+   [33m[2m✓[22m[39m setup.sh takes <site> <code>, and still the older <site> <api> <code>, and says what it wants otherwise[33m 415[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/deploy.test.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 1994[2mms[22m[39m
+   [33m[2m✓[22m[39m the check run before a deploy names each missing variable and exits 1[33m 413[2mms[22m[39m
+   [33m[2m✓[22m[39m the check of the running site reports what it says, and a site that will not say[33m 1207[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/connect-agent.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 39[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/releases-rows.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 240[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/doc-page-links.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 86[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/attached-files.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 198[2mms[22m[39m
+[90mstderr[2m | tests/history-page.test.ts[2m > [22m[2man "is not" filter that hides every loaded session looks further back before saying none match
+[22m[39mAn update to FilterChips inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/history-page.test.ts[2m > [22m[2mpast the look-ahead, an empty filtered list offers Show more rather than a dead end
+[22m[39mAn update to FilterChips inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ [32m✓[39m [30m[43m app [49m[39m tests/history-page.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 195[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/databaseRecord.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 19[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/issues-filter-model.test.ts [2m([22m[2m21 tests[22m[2m)[22m[32m 23[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/boardPreview.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/delete-forever-dialog.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 142[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/releases-model.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/realtime-pass-order.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 188[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/keys.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/agents-model.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/history-typesafe-key.test.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 588[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/inbox-model.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 60[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/doc-save-state.test.ts [2m([22m[2m19 tests[22m[2m)[22m[32m 84[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/agent-row-file.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 130[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/archive-cross-links.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 104[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/property-editor-status.test.ts [2m([22m[2m5 tests[22m[2m)[22m[33m 676[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/canvasSafety.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/page-layout.test.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 577[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/hint.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 104[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/devmode-page.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 202[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/mobile-layers.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 66[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/knowledge-ui-import.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+[90mstderr[2m | tests/toast-room.test.ts[2m > [22m[2mAppToaster on a computer[2m > [22m[2ma toast shown over the comment box rises above it, and goes back once the box has gone
+[22m[39mAn update to ForwardRef(Toaster) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to Toast inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to Toast inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to ForwardRef(Toaster) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to ForwardRef(Toaster) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/toast-room.test.ts[2m > [22m[2mAppToaster on a computer[2m > [22m[2ma toast shown over the comment box rises above it, and goes back once the box has gone
+[22m[39mAn update to Toast inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to ForwardRef(Toaster) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ [32m✓[39m [30m[43m app [49m[39m tests/tool-names.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 62[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/import-undo.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 159[2mms[22m[39m
+[90mstderr[2m | tests/toast-room.test.ts[2m > [22m[2mAppToaster on a computer[2m > [22m[2ma box that arrives under a toast already showing pushes it up
+[22m[39mAn update to ForwardRef(Toaster) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to Toast inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to Toast inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to ForwardRef(Toaster) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to ForwardRef(Toaster) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/toast-room.test.ts[2m > [22m[2mAppToaster on a computer[2m > [22m[2ma box that arrives under a toast already showing pushes it up
+[22m[39mAn update to Toast inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to ForwardRef(Toaster) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/toast-room.test.ts[2m > [22m[2mAppToaster on a computer[2m > [22m[2ma toast on its way out keeps its room until it has gone
+[22m[39mAn update to ForwardRef(Toaster) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to Toast inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to Toast inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to ForwardRef(Toaster) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to ForwardRef(Toaster) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/toast-room.test.ts[2m > [22m[2mAppToaster on a computer[2m > [22m[2ma toast on its way out keeps its room until it has gone
+[22m[39mAn update to Toast inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to ForwardRef(Toaster) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/toast-room.test.ts[2m > [22m[2mAppToaster on a computer[2m > [22m[2ma toast on its way out keeps its room until it has gone
+[22m[39mAn update to ForwardRef(Toaster) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/toast-room.test.ts[2m > [22m[2mAppToaster on a computer[2m > [22m[2ma toast on its way out keeps its room until it has gone
+[22m[39mAn update to Toast inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to Toast inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to ForwardRef(Toaster) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to ForwardRef(Toaster) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/toast-room.test.ts[2m > [22m[2mAppToaster on a computer[2m > [22m[2ma toast on its way out keeps its room until it has gone
+[22m[39mAn update to ForwardRef(Toaster) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/toast-room.test.ts[2m > [22m[2mAppToaster on a computer[2m > [22m[2ma toast on its way out keeps its room until it has gone
+[22m[39mAn update to ForwardRef(Toaster) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to ForwardRef(Toaster) inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ [32m✓[39m [30m[43m app [49m[39m tests/toast-room.test.ts [2m([22m[2m9 tests[22m[2m)[22m[33m 554[2mms[22m[39m
+   [32m✓[39m AppToaster on a computer [2m(3)[22m
+     [33m[2m✓[22m[39m a toast on its way out keeps its room until it has gone[33m 310[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/history-model.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/legal-switch.test.ts [2m([22m[2m14 tests[22m[2m)[22m[33m 367[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/import-messages.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 75[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/databases/PropertyEditor.test.tsx [2m([22m[2m4 tests[22m[2m)[22m[33m 660[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/text-levels.test.ts [2m([22m[2m3 tests[22m[2m)[22m[33m 876[2mms[22m[39m
+   [33m[2m✓[22m[39m no screen sets words in text-4[33m 857[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/boardOutbox.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 273[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/attachments-files.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/assign-agent-ready.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 122[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/desktop-navigation.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 33[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/boardExport.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 37[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/import-key-column.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 91[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/connect-device.test.ts [2m([22m[2m3 tests[22m[2m)[22m[33m 553[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/core-only-tools.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 24[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/canvasTypeIn.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+[90mstderr[2m | tests/welcome-import.test.ts[2m > [22m[2mfirst run[2m > [22m[2mthe import is a quiet link that opens a dialog, not a disclosure
+[22m[39mAn update to Welcome inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/welcome-import.test.ts[2m > [22m[2mfirst run[2m > [22m[2mafter an import (local) the screen says the workspace is ready and opens it, not "Name your workspace"
+[22m[39mAn update to Welcome inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ [32m✓[39m [30m[43m app [49m[39m tests/workspace-import.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 45[2mms[22m[39m
+[90mstderr[2m | tests/welcome-import.test.ts[2m > [22m[2mfirst run[2m > [22m[2mafter an import (hosted) the screen says the workspace is ready and opens it, not "Name your workspace"
+[22m[39mAn update to Welcome inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ [32m✓[39m [30m[43m app [49m[39m tests/welcome-import.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 220[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/new-issue-labels.test.ts [2m([22m[2m3 tests[22m[2m)[22m[33m 442[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/pricing.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 198[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/components/intelligent-ui/__tests__/sandboxRuntime.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 70[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/tool-arguments.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 70[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/issues-screens.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 104[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/devices-in-settings.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 93[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/joiner-welcome.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 132[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/databases/rowLayout.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/kit-manifest.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 42[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/issue-key-links.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 53[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/export-runner-files.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/appPages/__tests__/states.test.tsx [2m([22m[2m3 tests[22m[2m)[22m[32m 180[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/canvasInspector.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 22[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/devmode-protocol.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/boardList.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/homes/__tests__/nativeSocket.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 19[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/atlas-pair.test.ts [2m([22m[2m3 tests[22m[2m)[22m[33m 453[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/vercel-config.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/public-copy.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/agents-rows.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 91[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/database-filter-rules.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/database-clipboard.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 23[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/history-map.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 186[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/devmode-keys.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/atlas-push.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/agent-run-tools.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/kit-sign.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 200[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/canvasTips.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/doc-file-paste.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 174[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/client-recipe.test.ts [2m([22m[2m4 tests[22m[2m)[22m[33m 1136[2mms[22m[39m
+   [33m[2m✓[22m[39m Connect a client on this computer says what cannot reach it, and where KRNL Cloud is set up (M12)[33m 1068[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/folder-page-per-folder.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 130[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/work-queue-note-clears.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 80[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/leftover-screens.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 44[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/databases/CanvasRows.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 46[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/inbox-rows.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 113[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/boardTemplates.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 17[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/page-tools-stay.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 128[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/homes/__tests__/add-cancel.test.tsx [2m([22m[2m2 tests[22m[2m)[22m[32m 135[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/rules-per-project.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 64[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/signin-return.test.ts [2m([22m[2m19 tests[22m[2m)[22m[32m 35[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/atlas-watch.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/command-menu-create-once.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 45[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/port-moved.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 63[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/canvas-look.test.ts [2m([22m[2m69 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/member-access-live.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 278[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/import-cancel-stops.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 138[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/relation-picker-settle.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 150[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/composer-mention-a11y.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 58[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/theme-default.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/wave3-gate.test.ts [2m([22m[2m54 tests[22m[2m)[22m[33m 532[2mms[22m[39m
+   [32m✓[39m wave 3 gate [2m(54)[22m
+     [33m[2m✓[22m[39m PageHeader is exported from src/shell/PageHeader.tsx[33m 343[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/bulk-bar-once.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 288[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/report-error.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 32[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/database-templates-sheet.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 160[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/database-filter-rule-keys.test.ts [2m([22m[2m1 test[22m[2m)[22m[33m 364[2mms[22m[39m
+   [33m[2m✓[22m[39m removing a rule with an unfinished edit leaves the next rule as it is saved[33m 362[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/held-runs-pages.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 109[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/page-picker-settle.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 55[2mms[22m[39m
+[90mstderr[2m | src/appPages/__tests__/missing.test.tsx[2m > [22m[2ma backend without App Pages is asked once, not on every page[2m > [22m[2mthe second and later pages do not ask again
+[22m[39mThe result of getSnapshot should be cached to avoid an infinite loop
+
+ [32m✓[39m [30m[43m app [49m[39m src/appPages/__tests__/missing.test.tsx [2m([22m[2m4 tests[22m[2m)[22m[32m 32[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/atlas-feed-read.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 104[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/desktop-theme.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 25[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/public-routes.test.ts [2m([22m[2m5 tests[22m[2m)[22m[33m 455[2mms[22m[39m
+   [33m[2m✓[22m[39m /docs opens before sign-in or Terms acceptance[33m 332[2mms[22m[39m
+[90mstderr[2m | tests/welcome-navigation.test.ts[2m > [22m[2mfirst-run welcome follows workspace updates and the explicit create route stays open
+[22m[39mAn update to SignedIn inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ [32m✓[39m [30m[43m app [49m[39m tests/welcome-navigation.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 54[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/chat-feed.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/inbox-rules.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/homes/__tests__/manage-fresh.test.tsx [2m([22m[2m2 tests[22m[2m)[22m[32m 189[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/boards-per-project.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 159[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/product-docs-per-project.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 72[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/paginated-args-change.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 21[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/offline-bar.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 30[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/app-page-title.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 48[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/back.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 41[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/inbox-ticks-leave.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 131[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/database-canvas.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/databases/OptionColourPicker.test.tsx [2m([22m[2m1 test[22m[2m)[22m[32m 205[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/motion.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/database-csv.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/room-code.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/doc-toc-current.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 34[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/issue-times-tick.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 25[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/definition-lists.test.ts [2m([22m[2m2 tests[22m[2m)[22m[33m 892[2mms[22m[39m
+   [33m[2m✓[22m[39m no <dl> holds anything but its terms and values[33m 883[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/confirm.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/labels.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 19[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/database-last-change.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 22[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/homes/__tests__/invite.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/databases/filterWords.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/project-archive-loading.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 72[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/title-focus-ring.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/landing-tabs.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 104[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/new-agent-once.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 130[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/feed-errors-readable.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 115[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/agents-page.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 68[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/history-filters-stable.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 36[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/knowledge-updated-ticks.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 62[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/frame-observer.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/run-availability-clock.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/export-zip-freed.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/export-staging-close.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/file-picker-focus.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/database-views.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/delete-forever-copy.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/history-setup.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 47[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/database-bulk-set-once.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 145[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/database-bulk.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/calendar-follows-pick.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 119[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/mobile-css-build.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/project-description-draft.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 33[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/components/intelligent-ui/__tests__/repair-once.test.tsx [2m([22m[2m1 test[22m[2m)[22m[32m 64[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/ids.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 17[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/databases/groups.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/database-timeline.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/backend-same-answer.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 158[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/inbox-badge.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/database-empty-views.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 17[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/agent-invite.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/databases/surface.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/databases/optionColours.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/sidebar-filing.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/connections-empty.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/databasePresentation.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/release-address.test.ts [2m([22m[2m23 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/session-hint.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/legal-front-matter.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/database-today.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 19[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/hosted-signout.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 31[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/issue-title-heading.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 25[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/history-map-drag.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/chat-scroll-hint.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 23[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/title-field-observer.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 39[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/prefetch.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/issue-edit.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/database-import.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/devmode-open.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/database-cell-links.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/homes/__tests__/badge.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/databaseHierarchy.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/components/intelligent-ui/__tests__/openUrl.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/revision-names.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/revision-preview.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/build-inputs.test.ts [2m([22m[2m3 tests[22m[2m)[22m[33m 1768[2mms[22m[39m
+   [33m[2m✓[22m[39m tsconfig.app.json reads nothing from outside hub/[33m 847[2mms[22m[39m
+   [33m[2m✓[22m[39m tsconfig.node.json reads nothing from outside hub/[33m 328[2mms[22m[39m
+   [33m[2m✓[22m[39m tsconfig.server.json reads nothing from outside hub/[33m 591[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/skip-link.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/board-presence-colours.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/session-env.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 38[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m src/databases/tabsInView.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/devmode-install.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m app [49m[39m tests/database-block-props.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 2[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m254 passed[39m[22m[90m (254)[39m
+[2m      Tests [22m [1m[32m2745 passed[39m[22m[2m | [22m[33m1 skipped[39m[90m (2746)[39m
+[2m   Start at [22m 07:55:17
+[2m   Duration [22m 96.59s[2m (tests 52%, import 34%, environment 10%, transform 3%)[22m
+
+[2m     Import [22m [30m[43m app [49m[39m [33m835 modules were evaluated 3085 times[39m[2m · 90.17s total, 34% of tracked time[22m
+[2m            [22m [2m~15.17s faster with [22m[33misolate: false[39m[2m — shared modules are evaluated once per worker instead of once per file[22m
+[2m            [22m [2mlearn more: https://vitest.dev/guide/improving-performance#test-isolation[22m
+
